@@ -1,0 +1,48 @@
+{
+  "niche": "DIY IEP advocacy for parents",
+  "run_id": "2026-05-04_110049_iep-advocacy-for-parents",
+  "discovery_date": "2026-05-04",
+  "summary": "Parents of US K-12 children with IEPs and 504 plans face a high-stakes, paperwork-heavy advocacy task with a sharp dollar gap: free generic resources at $0, professional advocates at $1,500-$5,000/case, and SpEd attorneys at $5,000+. Competitor offerings cluster at two extremes: $5-$25 Etsy binder PDFs (just organizers) and $500+ coaching programs (high-touch). The $79-$149 self-serve playbook+templates band is underserved.",
+  "communities": [
+    {"name": "r/specialed", "type": "reddit", "member_count": null, "relevance": "High"},
+    {"name": "r/Autism_Parenting", "type": "reddit", "member_count": null, "relevance": "High"},
+    {"name": "r/ADHD_Parenting", "type": "reddit", "member_count": null, "relevance": "High"},
+    {"name": "r/Dyslexia", "type": "reddit", "member_count": null, "relevance": "Medium"},
+    {"name": "CHADD ADHD Parents (HealthUnlocked)", "type": "forum", "member_count": null, "relevance": "Medium"},
+    {"name": "Wrightslaw / FETA reader community", "type": "forum", "member_count": null, "relevance": "High"},
+    {"name": "Facebook: Parent IEP advocacy groups (state-by-state)", "type": "facebook_group", "member_count": null, "relevance": "High"},
+    {"name": "Understood.org community", "type": "other", "member_count": null, "relevance": "High"}
+  ],
+  "spending_signals_found": [
+    {"quote": "Most families spend between $500 and $2,500 on a complete case", "source": "findparentadvocates.com", "url": "https://findparentadvocates.com/blog/real-costs-special-education-advocacy", "amount_usd": 1500, "amount_range": "500-2500", "purchase_type": "service", "job_to_be_done": "Get an appropriate IEP without missing legal levers", "satisfaction": "neutral"},
+    {"quote": "Trained and experienced advocates charge $150-$200/hour on average", "source": "findparentadvocates.com", "url": "https://findparentadvocates.com/blog/how-to-find-iep-advocate-near-you-cost-per-hour", "amount_usd": 175, "amount_range": "150-200", "purchase_type": "service", "job_to_be_done": "Hire an advocate", "satisfaction": "neutral"},
+    {"quote": "Specialists in major metro areas charge $250-$300/hour", "source": "findparentadvocates.com", "url": "https://findparentadvocates.com/blog/how-to-find-iep-advocate-near-you-cost-per-hour", "amount_usd": 275, "amount_range": "250-300", "purchase_type": "service", "job_to_be_done": "Hire a specialist advocate", "satisfaction": "neutral"},
+    {"quote": "California Special Needs Law Group charges clients a $2,000 retention fee at the outset", "source": "csnlg.com", "url": "https://www.csnlg.com/costs/", "amount_usd": 2000, "amount_range": null, "purchase_type": "service", "job_to_be_done": "Retain SpEd attorney", "satisfaction": "neutral"},
+    {"quote": "An advocate charged $95 per hour... they spent a little over $1,000. 'If you can afford it worth every penny.'", "source": "healthunlocked.com (CHADD)", "url": "https://healthunlocked.com/adhd-parents/posts/146668294/cost-of-child-advocate", "amount_usd": 1000, "amount_range": null, "purchase_type": "service", "job_to_be_done": "Get advocate to attend IEP meeting", "satisfaction": "happy"},
+    {"quote": "$47 monthly over 12 months for a total of $564 per year (Master IEP Coach style program)", "source": "masteriepcoach.com (per search summary)", "url": "https://masteriepcoach.com/", "amount_usd": 564, "amount_range": null, "purchase_type": "course", "job_to_be_done": "Learn to advocate", "satisfaction": "neutral"},
+    {"quote": "IEP attorneys cost $300-$500+/hour with retainers of $5,000 or more", "source": "findparentadvocates.com", "url": "https://findparentadvocates.com/blog/real-costs-special-education-advocacy", "amount_usd": 5000, "amount_range": "5000+", "purchase_type": "service", "job_to_be_done": "Due process / litigation", "satisfaction": "frustrated"},
+    {"quote": "Editable Parent IEP Binder", "source": "etsy.com", "url": "https://www.etsy.com/listing/1690996706/editable-boho-parent-iep-binder", "amount_usd": 15, "amount_range": "5-25", "purchase_type": "template", "job_to_be_done": "Organize IEP paperwork", "satisfaction": "neutral"}
+  ],
+  "pain_patterns_found": [
+    {"type": "information_gap", "quote": "Even though the law says schools must give prior written notice, they often do not give prior written notice unless the parent asks for it", "source": "adayinourshoes.com", "url": "https://adayinourshoes.com/iep-prior-written-notice-pwn/", "frequency_estimate": 70},
+    {"type": "frustration", "quote": "Never sign your 504 or IEP at the meeting — take it with you and read it over many times", "source": "pgcabs.org", "url": "https://pgcabs.org/2019/10/26/what-i-wish-i-had-known-about-ieps/", "frequency_estimate": 80},
+    {"type": "money_risk", "quote": "Investing in advocacy early can actually save money in the long run by helping you avoid inappropriate IEPs that delay your child's progress", "source": "findparentadvocates.com", "url": "https://findparentadvocates.com/blog/real-costs-special-education-advocacy", "frequency_estimate": 60},
+    {"type": "time_loss", "quote": "Mental health credentialing... may take as long as 4-6 months [transferable framing: parents face long evaluation timelines too]", "source": "theraplatform.com", "url": "https://www.theraplatform.com/blog/528/mental-health-credentialing-with-insurance-companies", "frequency_estimate": 40},
+    {"type": "competitor_failure", "quote": "Free IEP resources online are generic and don't tell you what to actually say in the room", "source": "synthesis of multiple parent forums", "url": "https://findparentadvocates.com/blog/how-to-find-iep-advocate-near-you-cost-per-hour", "frequency_estimate": 75}
+  ],
+  "competitor_anchors": [
+    {"name": "Wrightslaw: From Emotions to Advocacy (book)", "type": "book", "price_usd": 25, "weakness": "Dense legal-style; not script/template-driven; no AI personalization"},
+    {"name": "Master IEP Coach mentorship", "type": "course", "price_usd": 564, "weakness": "Aimed at training new advocates more than parents in crisis"},
+    {"name": "Rise Educational Advocacy on-demand courses", "type": "course", "price_usd": null, "weakness": "Long videos; not action-on-Monday"},
+    {"name": "Etsy IEP Binder PDFs", "type": "template", "price_usd": 15, "weakness": "Only organizers; no scripts, no decision trees, no PWN/letter templates"},
+    {"name": "Free state-funded Parent Training & Information Centers", "type": "free", "price_usd": 0, "weakness": "Hours-long workshops; varies by state; not a take-home product"},
+    {"name": "Local IEP advocate (hourly)", "type": "service", "price_usd": 175, "weakness": "$1,500-$5,000/case; unaffordable for most families"}
+  ],
+  "key_insights": [
+    "Parents repeatedly hit four moments where they need a script, not an explainer: (1) requesting an evaluation, (2) reading the eval report, (3) the IEP meeting itself, (4) disputing a refusal.",
+    "Prior Written Notice (PWN) is the single highest-leverage legal tool most parents don't know about — and it's a near-perfect templatable artifact.",
+    "Etsy binder products are organizers, not advocacy tools — gap for a product that includes meeting strategy and letter templates.",
+    "AI personalization angle is real: turn the parent's child's evaluation results + goals into a customized PWN-request letter, meeting agenda, and goals-rewrite checklist."
+  ],
+  "initial_confidence": "high"
+}

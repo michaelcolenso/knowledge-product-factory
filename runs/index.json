@@ -1,0 +1,46 @@
+[
+  {
+    "run_id": "2026-05-04_105727_discover",
+    "mode": "discover",
+    "niche": null,
+    "status": "completed",
+    "executor": "agentic",
+    "outcome": "Surfaced 4 niche candidates; winner: DIY IEP advocacy for parents",
+    "next_run": "2026-05-04_110049_iep-advocacy-for-parents"
+  },
+  {
+    "run_id": "2026-05-04_110049_iep-advocacy-for-parents",
+    "mode": "full",
+    "niche": "DIY IEP advocacy for parents",
+    "status": "completed",
+    "executor": "agentic",
+    "opportunity_score": 23,
+    "decision": "CREATE",
+    "gate_results": {
+      "spending": true,
+      "pain": true,
+      "score": true,
+      "validation": true
+    },
+    "artifact_paths": {
+      "run_config": "runs/2026-05-04_110049_iep-advocacy-for-parents/run_config.json",
+      "intake": "runs/2026-05-04_110049_iep-advocacy-for-parents/intake.json",
+      "discovery_report": "runs/2026-05-04_110049_iep-advocacy-for-parents/discovery_report.json",
+      "spending_signals": "runs/2026-05-04_110049_iep-advocacy-for-parents/spending_signals.json",
+      "pain_map": "runs/2026-05-04_110049_iep-advocacy-for-parents/pain_map.json",
+      "competitor_map": "runs/2026-05-04_110049_iep-advocacy-for-parents/competitor_map.json",
+      "opportunity_score": "runs/2026-05-04_110049_iep-advocacy-for-parents/opportunity_score.json",
+      "product_brief": "runs/2026-05-04_110049_iep-advocacy-for-parents/product_brief.json",
+      "outline": "runs/2026-05-04_110049_iep-advocacy-for-parents/outline.json",
+      "knowledge_base": "runs/2026-05-04_110049_iep-advocacy-for-parents/knowledge_base.json",
+      "draft_product": "runs/2026-05-04_110049_iep-advocacy-for-parents/draft_product.md",
+      "artifact_manifest": "runs/2026-05-04_110049_iep-advocacy-for-parents/artifact_manifest.json",
+      "personalization_spec": "runs/2026-05-04_110049_iep-advocacy-for-parents/personalization_spec.json",
+      "package_manifest": "runs/2026-05-04_110049_iep-advocacy-for-parents/package_manifest.json",
+      "launch_assets": "runs/2026-05-04_110049_iep-advocacy-for-parents/launch_assets.json",
+      "sales_page": "runs/2026-05-04_110049_iep-advocacy-for-parents/launch/sales_page.md",
+      "validation_report": "runs/2026-05-04_110049_iep-advocacy-for-parents/validation_report.json",
+      "postmortem": "runs/2026-05-04_110049_iep-advocacy-for-parents/postmortem.json"
+    }
+  }
+]

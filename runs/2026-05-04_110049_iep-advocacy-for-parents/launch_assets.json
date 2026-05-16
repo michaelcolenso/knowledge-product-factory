@@ -1,0 +1,41 @@
+{
+  "product": "The IEP Meeting Playbook",
+  "audience": "US parents of K-12 children with IEPs, 504s, or pending evaluations",
+  "channels": [
+    "Gumroad listing (instant download)",
+    "Stripe-direct landing page (sales_page.md)",
+    "Reddit organic: r/specialed, r/Autism_Parenting, r/ADHD_Parenting, r/Dyslexia (after sustained unpaid contribution)",
+    "Facebook: state IEP advocacy groups (with mod permission)",
+    "Threads / X / LinkedIn for top-of-funnel + lead magnet",
+    "Affiliate referrals via private SLPs, OTs, and pediatric psychologists (10-20% commission)",
+    "Cross-promo: ADHD/autism newsletters in the Understood-adjacent space"
+  ],
+  "pricing": {
+    "basic_usd": 79,
+    "pro_usd": 99,
+    "complete_usd": 149,
+    "default_tier": "Pro",
+    "complete_monthly_cap_units": 25
+  },
+  "assets": [
+    {"name": "Sales page", "path": "launch/sales_page.md"},
+    {"name": "Gumroad listing", "path": "launch/gumroad_listing.md"},
+    {"name": "Lead magnet (PWN sentence)", "path": "launch/lead_magnet.md"},
+    {"name": "Launch posts (5 in sequence)", "path": "launch/launch_posts.md"},
+    {"name": "FAQ", "path": "launch/faq.md"},
+    {"name": "Objection handling", "path": "launch/objection_handling.md"}
+  ],
+  "lead_magnet": {
+    "name": "The One Sentence Schools Don't Want You to Say",
+    "promise": "Teach the single highest-leverage move in the playbook (Prior Written Notice request) in 6 pages and 10 minutes.",
+    "conversion_path": "Free PDF → email sequence → tripwire purchase ($79 Basic)"
+  },
+  "first_30_days_plan": [
+    "Day -14 to -1: Pre-launch — final passes on playbook, set up Gumroad + Stripe, build lead-magnet landing page",
+    "Day 1: Soft launch to existing email list / personal network",
+    "Day 2-7: Drop Post 1 + Post 2 organically; warm up Reddit accounts with unpaid contribution if not already warm",
+    "Day 8-14: Drop Post 3 + Post 4; reach out to 10 affiliate prospects (SLPs, OTs, peds psychs)",
+    "Day 15-21: Drop Post 5; first round of buyer interviews / testimonial collection",
+    "Day 22-30: First product update based on buyer feedback; ship version 1.1 of any letter that's getting repeated questions"
+  ]
+}

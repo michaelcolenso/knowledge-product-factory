@@ -1,0 +1,28 @@
+{
+  "items": [
+    {"name": "Initial Evaluation Request", "file_name": "artifacts/letter_eval_request.md", "purpose": "Parent letter requesting comprehensive evaluation under IDEA", "format": "markdown", "category": "letter"},
+    {"name": "Records Request", "file_name": "artifacts/letter_records_request.md", "purpose": "Request complete educational records under FERPA + IDEA", "format": "markdown", "category": "letter"},
+    {"name": "Prior Written Notice Request on Refusal", "file_name": "artifacts/letter_pwn_request_on_denial.md", "purpose": "Convert a school refusal into a documented written record", "format": "markdown", "category": "letter"},
+    {"name": "IEE Request", "file_name": "artifacts/letter_iee_request.md", "purpose": "Request Independent Educational Evaluation at public expense", "format": "markdown", "category": "letter"},
+    {"name": "24-Hour Follow-Up", "file_name": "artifacts/letter_followup_24h.md", "purpose": "Lock in meeting outcomes within 24 hours", "format": "markdown", "category": "letter"},
+    {"name": "State Complaint Starter", "file_name": "artifacts/letter_state_complaint_starter.md", "purpose": "Starter draft for filing a state special education complaint", "format": "markdown", "category": "letter"},
+    {"name": "Parent Input Statement Template", "file_name": "artifacts/parent_input_template.md", "purpose": "Pre-meeting written input — strengths, concerns, asks, acceptance criteria", "format": "markdown", "category": "template"},
+    {"name": "IEP Meeting Day Agenda + Asks Sheet", "file_name": "artifacts/meeting_day_agenda.md", "purpose": "One-page agenda + asks sheet + script quick-reference for the meeting", "format": "markdown", "category": "template"},
+    {"name": "SMART Goal Rewriter", "file_name": "artifacts/smart_goal_rewriter.md", "purpose": "Convert vague IEP goals into SMART form, in real time at the meeting", "format": "markdown", "category": "checklist"},
+    {"name": "IEP Red-Flag Review Checklist", "file_name": "artifacts/iep_redflag_checklist.md", "purpose": "Catch silent downgrades between the meeting and the draft IEP", "format": "markdown", "category": "checklist"},
+    {"name": "Eval Report Critical Reading Checklist", "file_name": "artifacts/eval_report_checklist.md", "purpose": "7-question critical read of the school's evaluation report", "format": "markdown", "category": "checklist"},
+    {"name": "Dispute Decision Tree", "file_name": "artifacts/dispute_decision_tree.md", "purpose": "Pick the right escalation path when the school says no", "format": "markdown", "category": "decision_tool"},
+    {"name": "Evaluation & Documents Tracker", "file_name": "artifacts/evaluation_tracker.csv", "purpose": "Cross-year log of every evaluation, IEP, progress report, and letter", "format": "csv", "category": "tracker"},
+    {"name": "Binder Index", "file_name": "artifacts/binder_index.md", "purpose": "5-tab binder structure for organizing the IEP file", "format": "markdown", "category": "template"},
+    {"name": "Personalization Prompt Pack", "file_name": "artifacts/personalization_prompts.md", "purpose": "10 grounded LLM prompts for personalizing every letter to the parent's situation", "format": "markdown", "category": "ai_prompts"}
+  ],
+  "total_count": 15,
+  "categories": {
+    "letters": 6,
+    "templates": 3,
+    "checklists": 3,
+    "decision_tools": 1,
+    "trackers": 1,
+    "ai_prompts": 1
+  }
+}

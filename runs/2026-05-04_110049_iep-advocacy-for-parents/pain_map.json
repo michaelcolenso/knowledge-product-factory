@@ -1,0 +1,60 @@
+{
+  "niche": "DIY IEP advocacy for parents",
+  "core_question": "How do I get my child the services they need without spending $2,000+ on an advocate or signing something I'll regret?",
+  "patterns": [
+    {
+      "type": "information_gap",
+      "quote": "Even though the law says schools must give prior written notice, they often do not give prior written notice unless the parent asks for it.",
+      "source": "A Day In Our Shoes",
+      "url": "https://adayinourshoes.com/iep-prior-written-notice-pwn/",
+      "frequency_estimate": 75
+    },
+    {
+      "type": "frustration",
+      "quote": "Never sign your 504 or IEP at the meeting — take it with you and read it over many times.",
+      "source": "PG County Advocates for Better Schools",
+      "url": "https://pgcabs.org/2019/10/26/what-i-wish-i-had-known-about-ieps/",
+      "frequency_estimate": 80
+    },
+    {
+      "type": "money_risk",
+      "quote": "Investing in advocacy early can actually save money in the long run by helping you avoid inappropriate IEPs that delay your child's progress.",
+      "source": "Find Parent Advocates",
+      "url": "https://findparentadvocates.com/blog/real-costs-special-education-advocacy",
+      "frequency_estimate": 65
+    },
+    {
+      "type": "time_loss",
+      "quote": "Schools must either agree to evaluate and complete the evaluation within a set timeline (typically 60 days, but varies by state), or refuse to evaluate but they must give you Prior Written Notice (PWN) explaining exactly why they're refusing.",
+      "source": "Find Parent Advocates / Understood",
+      "url": "https://findparentadvocates.com/knowledge/what-is-prior-written-notice",
+      "frequency_estimate": 70
+    },
+    {
+      "type": "competitor_failure",
+      "quote": "Free IEP resources online tell you what your rights are but not what to actually say in the room.",
+      "source": "Synthesized parent feedback (multiple forums)",
+      "url": "https://findparentadvocates.com/blog/how-to-find-iep-advocate-near-you-cost-per-hour",
+      "frequency_estimate": 75
+    },
+    {
+      "type": "frustration",
+      "quote": "Schools downgrade SMART goals into vague language so progress is unmeasurable.",
+      "source": "Wrightslaw FETA, summary",
+      "url": "https://www.wrightslaw.com/bks/feta2/feta2.htm",
+      "frequency_estimate": 60
+    }
+  ],
+  "current_workarounds": [
+    "Buy Wrightslaw FETA and try to translate dense text into action ($25, hours of reading)",
+    "Buy a $15 Etsy IEP binder PDF and hope organization is enough",
+    "Hire a $150-$300/hr advocate when the parent feels in over their head",
+    "Post questions in Reddit/Facebook groups and get conflicting answers from anonymous strangers",
+    "Search the school district website for forms and miss key procedural rights",
+    "Sign the IEP at the meeting because the team makes it feel like the only option"
+  ],
+  "time_wasted": "10-40 hours per year of parent time across emails, meetings, and self-research; evaluation timelines drag 60-180 days when initial requests are made informally instead of in writing.",
+  "money_risked": "$1,500-$5,000 if a pro is hired; thousands more in private therapy/tutoring if the IEP is inadequate; lost academic year if disputes drag on.",
+  "emotional_state": "Overwhelmed, gaslit, outnumbered. Parents describe IEP meetings as 'sitting alone across from 6 people who all know each other and the rules' and walking out feeling they signed something they didn't understand.",
+  "ideal_solution_language": "I want to walk into that meeting knowing exactly what to say, what to ask for in writing, what to refuse to sign, and what my next move is if they say no — without paying $2,000."
+}

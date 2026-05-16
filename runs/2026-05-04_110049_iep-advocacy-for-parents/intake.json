@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "niche": "DIY IEP advocacy for parents",
+  "niche_specificity_check": "PASS - specific role (parent), specific instrument (IEP), specific action (advocacy), and specific stage (pre/during meetings + dispute escalation).",
+  "max_weeks": 3,
+  "constraints": {
+    "format_candidates": ["playbook", "template_library"],
+    "price_range_usd": [79, 149],
+    "scope_exclusions": [
+      "Cannot give legal advice",
+      "Not a substitute for an attorney in due process or litigation",
+      "US-only (IDEA + Section 504 framework)"
+    ]
+  }
+}

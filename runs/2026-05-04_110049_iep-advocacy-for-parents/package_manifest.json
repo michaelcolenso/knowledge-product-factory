@@ -1,0 +1,74 @@
+{
+  "product_name": "The IEP Meeting Playbook",
+  "version": "1.0.0",
+  "tiers": [
+    {
+      "name": "Basic",
+      "price_usd": 79,
+      "tier": "basic",
+      "included_files": [
+        "draft_product.md  (The 80-page Playbook)",
+        "artifacts/letter_eval_request.md",
+        "artifacts/letter_records_request.md",
+        "artifacts/letter_pwn_request_on_denial.md",
+        "artifacts/letter_iee_request.md",
+        "artifacts/letter_followup_24h.md",
+        "artifacts/letter_state_complaint_starter.md",
+        "artifacts/parent_input_template.md",
+        "artifacts/meeting_day_agenda.md",
+        "artifacts/smart_goal_rewriter.md",
+        "artifacts/iep_redflag_checklist.md",
+        "artifacts/eval_report_checklist.md",
+        "artifacts/dispute_decision_tree.md",
+        "artifacts/evaluation_tracker.csv",
+        "artifacts/binder_index.md"
+      ],
+      "delivery": "Single ZIP. PDF playbook + DOCX/Google-Docs templates + CSV tracker. Lifetime access. Free updates for 12 months."
+    },
+    {
+      "name": "Pro",
+      "price_usd": 99,
+      "tier": "pro",
+      "included_files": [
+        "[everything in Basic]",
+        "artifacts/personalization_prompts.md  (Personalization Prompt Pack)",
+        "Bonus: 60-min recorded walkthrough video — how to run a meeting from this playbook (planned post-launch)"
+      ],
+      "delivery": "Single ZIP. Includes the AI Personalization Pack. Lifetime access. Free updates for 12 months."
+    },
+    {
+      "name": "Complete (with attorney consult voucher)",
+      "price_usd": 149,
+      "tier": "complete",
+      "included_files": [
+        "[everything in Pro]",
+        "Voucher: $50 credit toward initial consult with one of 3 partner SpEd attorneys (subject to availability)",
+        "Bonus: 90-day private email Q&A with the author (response within 3 business days)"
+      ],
+      "delivery": "As Pro, plus voucher PDF + dedicated support email. Limited to 25 buyers per month for support quality."
+    }
+  ],
+  "default_tier": "Pro",
+  "delivery_notes": [
+    "Primary distribution: Gumroad (instant download) and direct Stripe-checkout landing page",
+    "Files: PDF playbook, DOCX templates (also Google Docs share links), CSV tracker, Markdown source for all letters (for power users)",
+    "All content versioned — buyers receive update emails when v1.x ships",
+    "EU/CA/UK acceptable: educational content; no legal practice across jurisdictions",
+    "Refund policy: 30-day no-questions-asked"
+  ],
+  "bonuses": [
+    "Pro tier: AI Personalization Prompt Pack (10 prompts, model-agnostic)",
+    "Pro tier: post-launch recorded walkthrough video (delivered when ready)",
+    "Complete tier: $50 SpEd attorney consult voucher",
+    "Complete tier: 90-day email Q&A with author"
+  ],
+  "guarantee": "30-day money-back guarantee. If you used at least one template, sent at least one letter, and the playbook didn't help — refund, no questions, you keep the files.",
+  "gate_4_check": {
+    "main_draft_present": true,
+    "support_artifacts_count": 15,
+    "support_artifacts_threshold": 3,
+    "package_manifest_present": true,
+    "decision": "PASS",
+    "notes": "Far exceeds the 3-artifact floor (15 artifacts: 6 letters, 3 templates, 3 checklists, 1 decision tool, 1 tracker, 1 prompt pack). Main draft is 80-page playbook. Three priced tiers defined."
+  }
+}

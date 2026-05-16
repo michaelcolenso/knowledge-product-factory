@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-05-04_110049_iep-advocacy-for-parents",
+  "mode": "full",
+  "niche": "DIY IEP advocacy for parents",
+  "max_weeks": 3,
+  "min_score": 18,
+  "with_personalization": true,
+  "model_provider": "agentic",
+  "constraints": {
+    "format_candidates": ["playbook", "template_library"],
+    "price_range_usd": [79, 149]
+  },
+  "started_at": "2026-05-04T11:00:49Z",
+  "executor": "Claude (agentic KPF)",
+  "upstream_run": "2026-05-04_105727_discover"
+}

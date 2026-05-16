@@ -1,0 +1,38 @@
+{
+  "opportunity_name": "The IEP Meeting Playbook: Walk In Prepared, Walk Out With What Your Child Needs",
+  "target_user": "Parents (US public-school) of K-12 children with active IEPs or 504s, or parents trying to get an initial evaluation. Primary segment: parents in the 30-90 days before an annual IEP, triennial reevaluation, or after a denial of services. Secondary: parents new to the process post-diagnosis (autism, ADHD, dyslexia).",
+  "format": "playbook",
+  "core_promise": "Walk into your child's IEP meeting knowing exactly what to ask for, what to refuse to sign, and what to put in writing afterward — without spending $2,000 on an advocate.",
+  "price": 99,
+  "price_justification": "Sits in the documented gap between $5-$25 Etsy organizers and $500-$5,000 advocate/attorney fees. Anchors against a single advocate hour ($150-$300) so the playbook + templates pay for themselves on the first request letter that lands you a faster evaluation.",
+  "ai_leverage": "Optional Personalization Pack uses an LLM (any of ChatGPT/Claude/Gemini) with grounded prompts that ingest the parent's actual evaluation report and current IEP, then produce: (1) a tailored Prior Written Notice request letter, (2) a meeting agenda with specific asks tied to deficits in the eval, (3) rewrites of vague IEP goals into SMART form. Disclaimer-bound: educational, not legal advice.",
+  "differentiator": "Three things together that no competitor bundles: (1) plain-English procedural map of IDEA / 504, (2) a meeting-day script with what to say verbatim and what NOT to sign, (3) a 14-template letter library covering every leverage point from initial evaluation request through PWN-on-denial. AI personalization optional and grounded.",
+  "deliverables": [
+    "60-90 page playbook PDF (8 chapters, action-first)",
+    "14-template letter & email library (DOCX + Google Docs links)",
+    "IEP Meeting Day Script + Agenda (printable)",
+    "Evaluation Tracker spreadsheet (Google Sheets + CSV)",
+    "Goal-Rewriter checklist (turn vague goals into SMART)",
+    "Denial Response Decision Tree (one-page PDF)",
+    "Personalization Prompt Pack (10 grounded prompts for ChatGPT/Claude/Gemini)"
+  ],
+  "distribution_channels": [
+    "Reddit: r/specialed, r/Autism_Parenting, r/ADHD_Parenting, r/Dyslexia (helpful comments + AMA, then product link in profile / pinned)",
+    "Facebook state-by-state IEP advocacy groups (organic posts + pinned testimonials)",
+    "Affiliate partnerships with private SLPs, OTs, and pediatric psychologists (10-20% commission)",
+    "Cross-promo with ADHD/autism newsletters (Understood-adjacent creators)",
+    "Gumroad listing + Stripe-direct landing page",
+    "TikTok / Instagram: short-form 'what NOT to sign at your IEP' clips"
+  ],
+  "success_metrics": {
+    "user_goal": "Parent leaves the next IEP meeting with at least one concrete written commitment they didn't have before, and at least one document they refused to sign on the spot.",
+    "financial_goal": "$15,000 in first 90 days (~150 units at $99); $50,000 in first 12 months including affiliate channel.",
+    "impact_goal": "1,000 parents with a printed playbook in their hands by end of Year 1; documented testimonials of evaluation requests granted within 60 days."
+  },
+  "guardrails": [
+    "Every legal-procedural claim cites IDEA / 34 CFR Part 300 / Section 504 with the specific provision.",
+    "Disclaimer on every chapter: educational content, not legal advice; recommend consulting an attorney for due process.",
+    "Personalization Pack instructs LLM to refuse legal-strategy questions and redirect to consulting a SpEd attorney.",
+    "Avoid promising outcomes; promise process competence."
+  ]
+}

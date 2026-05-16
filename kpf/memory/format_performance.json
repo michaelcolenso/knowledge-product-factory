@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "format": "playbook + template_library",
+    "observed_in": ["2026-05-04_110049_iep-advocacy-for-parents"],
+    "fit_when": "Niche has procedural levers (regulations, deadlines, refusal-paper-trail mechanics) AND a calendar-driven recurring event (annual meeting, audit, filing deadline)",
+    "chapter_structure": "before / during / after + dispute escalation + annual cycle",
+    "price_band_usd": [79, 149]
+  },
+  {
+    "format": "ai_personalization_pack",
+    "observed_in": ["2026-05-04_110049_iep-advocacy-for-parents"],
+    "fit_when": "Each letter or artifact has a fill-in-the-blank skeleton; parent has document-level context (eval reports, draft IEP) that can be safely redacted and pasted into an LLM",
+    "key_pattern": "Universal preamble that instructs the LLM to: produce parent letter not legal pleading; neutral tone; cite regulations only when relevant; refuse legal-strategy advice; restrict state-specific claims; redact PII guidance up front",
+    "price_lift_usd": 20
+  }
+]

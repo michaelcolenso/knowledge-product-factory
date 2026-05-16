@@ -18,5 +18,15 @@
   {
     "niche": "therapist insurance credentialing",
     "run_id": "2026-03-06_024615_therapist_insurance_credentialing"
+  },
+  {
+    "niche": "DIY IEP advocacy for parents",
+    "run_id": "2026-05-04_110049_iep-advocacy-for-parents",
+    "score": 23,
+    "decision": "CREATE",
+    "format": "playbook + template_library",
+    "price_band_usd": [79, 149],
+    "key_lever": "Prior Written Notice (34 CFR §300.503)",
+    "executor": "agentic"
   }
 ]
