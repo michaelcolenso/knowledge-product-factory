@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title }}</title>
+  <style>
+    :root {
+      --ink: #1b2430;
+      --muted: #526071;
+      --accent: #1d4ed8;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      max-width: 780px;
+      padding: 48px 32px 72px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background: #ffffff;
+    }
+    header.cover {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 24px;
+      margin-bottom: 36px;
+    }
+    header.cover h1 {
+      margin: 0 0 10px;
+      font-size: 2.2rem;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    header.cover p.subtitle {
+      margin: 0;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+    h1, h2, h3, h4 {
+      color: var(--ink);
+      line-height: 1.3;
+      margin-top: 2rem;
+    }
+    h2 {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      page-break-after: avoid;
+    }
+    blockquote {
+      margin: 1.25rem 0;
+      padding: 12px 18px;
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      color: var(--muted);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface);
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+      overflow-x: auto;
+    }
+    pre code { background: none; padding: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.25rem 0;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--surface); font-weight: 600; }
+    section.artifacts {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 2px solid var(--border);
+    }
+    @media print {
+      body { max-width: none; padding: 0; font-size: 11pt; }
+      header.cover { page-break-after: always; }
+      h2 { page-break-before: auto; page-break-after: avoid; }
+      table, pre, blockquote { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="cover">
+    <h1>{{ title }}</h1>
+    {% if subtitle %}
+    <p class="subtitle">{{ subtitle }}</p>
+    {% endif %}
+  </header>
+
+  <main>
+    {{ body_html | safe }}
+  </main>
+
+  {% if artifacts %}
+  <section class="artifacts">
+    <h2>Included Support Artifacts</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Artifact</th>
+          <th>File</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in artifacts %}
+        <tr>
+          <td>{{ item.name }}</td>
+          <td><code>{{ item.file_name }}</code></td>
+          <td>{{ item.purpose }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  {% endif %}
+</body>
+</html>

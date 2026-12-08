@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kpf"
-version = "0.1.0"
-description = "Knowledge Product Factory - A CLI-driven, schema-first, multi-agent system for creating info products"
+version = "0.2.0"
+description = "Knowledge Product Factory - Agentic workflow with deterministic schema, gate, memory, and export tooling"
 readme = "README.md"
 requires-python = ">=3.12"
 license = {text = "MIT"}
@@ -13,7 +13,7 @@ authors = [
     {name = "KPF Team"}
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
@@ -25,23 +25,23 @@ dependencies = [
     "jinja2>=3.1.0",
     "rich>=13.0.0",
     "python-dotenv>=1.0.0",
-    "orjson>=3.9.0",
     "markdown>=3.5.0",
 ]
 
 [project.optional-dependencies]
-openai = ["openai>=1.0.0"]
-anthropic = ["anthropic>=0.18.0"]
-gemini = ["google-generativeai>=0.3.0"]
 dev = [
     "pytest>=8.0.0",
     "pytest-cov>=4.0.0",
     "ruff>=0.2.0",
     "mypy>=1.8.0",
+    "types-Markdown>=3.5.0",
 ]
 
 [project.scripts]
 kpf = "kpf.main:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["kpf"]
 
 [tool.ruff]
 line-length = 100
