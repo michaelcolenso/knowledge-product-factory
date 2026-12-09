@@ -1,0 +1,74 @@
+{
+  "run_id": "2026-05-04_110049_iep-advocacy-for-parents",
+  "completion_date": "2026-05-04",
+  "niche": "DIY IEP advocacy for parents",
+  "mode": "full",
+  "final_status": "SUCCESS",
+  "opportunity_score": 23,
+  "decision": "CREATE",
+  "what_worked": [
+    "Discover phase across 4 candidate niches surfaced a clear winner instead of locking in too early — the bimodal pricing structure ($15 vs $1,500+) was the decisive signal.",
+    "Anchoring every spending claim to a concrete URL kept the opportunity-score justification grounded.",
+    "Pain map captured the parent's own words ('I want to walk in knowing exactly what to say...without paying $2,000') — those words drove the sales page headline.",
+    "Outline-first drafting kept the playbook scope honest; the 8 chapters mapped 1:1 to the 4 leverage points + meeting day + dispute path.",
+    "Personalization Pack with universal preamble approach is reusable across any future agentic-track product that includes AI prompts.",
+    "Tier structure (Basic/Pro/Complete) gave a natural place to put the AI Pack and the attorney voucher without bloating the core product."
+  ],
+  "what_didnt_work": [
+    "Reddit site-restricted search returned no results twice — site:reddit.com filtering is unreliable in this search environment. Used adayinourshoes / findparentadvocates / healthunlocked as proxies for community-sourced data.",
+    "Could not collect real testimonials in a single agentic run — sales page has a structural gap that needs the first 30 days of soft-launch to fill.",
+    "PDF design / cover art / video walkthrough are out of scope for an agentic markdown-only run."
+  ],
+  "surprises": [
+    "Master IEP Coach mentorship at $564/yr is positioned as training future advocates, not for parents in week-of-meeting crisis — bigger gap in the at-parent direct-product band than expected.",
+    "Etsy/TPT IEP binder products are pure organizers — no scripts, no decision trees, no letters. The competitive moat is wider than it looked from a glance at SERP.",
+    "March 26, 2025 FinCEN interim final rule effectively killed the BOI niche overnight; reinforces the value of a Discover-mode pass before committing to a build."
+  ],
+  "lessons_learned": [
+    "Bimodal pricing (cheap-organizer + expensive-pro) with no middle is one of the strongest single signals for a knowledge-product gap.",
+    "When a niche has procedural levers most users don't know about (PWN in this case), the strongest product hook is teaching the lever, not the broader topic.",
+    "AI personalization is best framed as 'grounded prompts' rather than 'AI features' — sells better and ships safer.",
+    "For any product touching the legal system, the safest framing is educational + disclaimer + 'attorney consult is the right next step when X.' That framing scales across niches (IEP advocacy, BOI, therapist credentialing, etc.).",
+    "Discover mode adds ~10% of effort and prevented committing to a deprecated niche (BOI). Worth the time on every future run."
+  ],
+  "memory_updates": {
+    "winning_niches": {
+      "name": "DIY IEP advocacy for parents",
+      "score": 23,
+      "format": "playbook + template_library",
+      "price_band_usd": [79, 149],
+      "key_lever": "Prior Written Notice (34 CFR §300.503) — most parents don't know about it",
+      "evidence_urls": [
+        "https://findparentadvocates.com/blog/real-costs-special-education-advocacy",
+        "https://www.csnlg.com/costs/",
+        "https://adayinourshoes.com/iep-prior-written-notice-pwn/"
+      ]
+    },
+    "failed_niches": {
+      "boi_fincen_reporting": "Killed March 26, 2025 by FinCEN interim final rule for domestic entities. Skip.",
+      "str_airbnb_compliance": "Too localized to package as one product; per-city variants don't scale in 2-4 weeks."
+    },
+    "search_patterns_that_worked": [
+      "[niche] paid \"$X\" parents reddit",
+      "[niche] cost hourly worth it",
+      "[niche] template printable Etsy digital download (to gauge floor pricing)",
+      "[niche] book recommended (to find reference-tier competitors like Wrightslaw)",
+      "[niche] online course $ enroll (to find course-tier competitors)"
+    ],
+    "search_patterns_that_failed": [
+      "site:reddit.com [terms] — frequently 0 results in this environment",
+      "reddit [terms] $ \"saved my business\" — too narrow, 0-low results"
+    ],
+    "format_performance": {
+      "playbook_plus_templates": "STRONG fit when the niche has procedural levers and a calendar-driven recurring event (meeting, audit, filing deadline). The 'before/during/after' chapter structure transfers across niches.",
+      "ai_personalization_pack": "Strong differentiator at +$20 over base playbook tier. Universal preamble approach is portable."
+    }
+  },
+  "recommendations_for_future": [
+    "Always run Discover for 30-60 minutes before committing to a Validate or Full run, even when the user has a strong opinion about the niche.",
+    "For any procedural / regulatory niche, search the agency primary source first to confirm the underlying regime hasn't changed (BOI lesson).",
+    "Build the Personalization Pack preamble into the standard playbook template — it's reusable.",
+    "Consider a follow-on product in the same space: 'The 504 Plan Playbook' is a near-trivial repackage of ~70% of this content for a slightly different audience.",
+    "Re-validate the Sentinel niches every 6 months — regulatory environments shift fast (BOI took weeks)."
+  ]
+}

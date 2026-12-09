@@ -1,0 +1,116 @@
+{
+  "product_title": "The IEP Meeting Playbook",
+  "subtitle": "Walk in prepared. Walk out with what your child needs. Without spending $2,000 on an advocate.",
+  "sections": [
+    {
+      "title": "Chapter 0: Read this first (10 min)",
+      "goal": "Orient the panicked parent. Tell them which chapter to read based on their situation (next meeting in 7 days vs. just got a refusal vs. brand new).",
+      "bullets": [
+        "Decision tree: how-soon-is-your-meeting → start here",
+        "What this playbook is and isn't (educational, not legal advice)",
+        "The 4 leverage points every parent has under IDEA"
+      ],
+      "artifacts_referenced": []
+    },
+    {
+      "title": "Chapter 1: The 5 things schools hope you don't know",
+      "goal": "Give the parent procedural leverage in plain English.",
+      "bullets": [
+        "Prior Written Notice (PWN): the document that turns 'no' into a paper trail",
+        "FAPE: the standard the IEP must meet, not what the school finds convenient",
+        "LRE: the principle behind placement decisions",
+        "Evaluation timelines: federal floor (60 days) vs. your state's actual rule",
+        "Procedural Safeguards: the booklet they hand you and what's actually in it"
+      ],
+      "artifacts_referenced": ["state_timeline_lookup"]
+    },
+    {
+      "title": "Chapter 2: Before the meeting (T-30 to T-7 days)",
+      "goal": "Get every paper trail and request started in writing.",
+      "bullets": [
+        "Request your child's complete educational record in writing",
+        "Send the evaluation request (or re-evaluation request) with the right phrasing",
+        "Prepare your parent-input statement",
+        "Read the eval report critically — the 7-question checklist",
+        "Pre-meeting email to set the agenda you want"
+      ],
+      "artifacts_referenced": ["letter_eval_request", "letter_records_request", "parent_input_template", "eval_report_checklist"]
+    },
+    {
+      "title": "Chapter 3: The day before (T-1)",
+      "goal": "Remove all in-room cognitive load.",
+      "bullets": [
+        "Print your meeting binder index",
+        "Bring a support person (rights + script for when school pushes back)",
+        "Set up phone audio recording (state-by-state consent rules)",
+        "The one-page 'asks' sheet",
+        "What to wear, where to sit, what to bring"
+      ],
+      "artifacts_referenced": ["meeting_day_agenda", "binder_index"]
+    },
+    {
+      "title": "Chapter 4: In the meeting — the script",
+      "goal": "Give the parent verbatim language for the 8 most common moments.",
+      "bullets": [
+        "Opening: setting the agenda you sent",
+        "When goals are vague — the SMART rewrite move",
+        "When services are reduced — asking for the data and the PWN",
+        "When placement is proposed — the LRE question",
+        "When the team rushes you — pacing language",
+        "When you don't understand a term — the 'pause and define' script",
+        "When you're asked to sign — the polite refusal-to-sign-today script",
+        "Closing: the email-summary commitment"
+      ],
+      "artifacts_referenced": ["meeting_day_agenda", "smart_goal_rewriter", "what_not_to_sign"]
+    },
+    {
+      "title": "Chapter 5: After the meeting (T+0 to T+10)",
+      "goal": "Lock in commitments and surface disagreements before they ossify.",
+      "bullets": [
+        "The 24-hour follow-up email (with template)",
+        "Reading the IEP draft they send back — the 5 red flags",
+        "Sign, sign-with-disagreement, or refuse-to-sign — decision tree",
+        "Filing your written disagreement / requesting PWN on any refusal"
+      ],
+      "artifacts_referenced": ["letter_followup_24h", "letter_pwn_request_on_denial", "iep_redflag_checklist"]
+    },
+    {
+      "title": "Chapter 6: When they say no",
+      "goal": "Walk through the dispute escalation ladder before nuclear options.",
+      "bullets": [
+        "Mediation, state complaint, IEE at public expense, due process — what each is and when to use it",
+        "Independent Educational Evaluation (IEE): when and how to request",
+        "State complaint vs. due process: which fits which problem",
+        "When to actually hire an attorney (and how to find one who works on contingency under IDEA)",
+        "What free state Parent Training & Information centers can do for you"
+      ],
+      "artifacts_referenced": ["letter_iee_request", "dispute_decision_tree", "letter_state_complaint_starter"]
+    },
+    {
+      "title": "Chapter 7: The annual cycle",
+      "goal": "Make next year easier than this year.",
+      "bullets": [
+        "The triennial reevaluation calendar",
+        "Building your child's data file across years",
+        "Transition planning (age 14-16+) — the future-self prep",
+        "Switching schools or districts — what carries over"
+      ],
+      "artifacts_referenced": ["evaluation_tracker"]
+    },
+    {
+      "title": "Chapter 8: Personalization with AI (optional)",
+      "goal": "Show the parent how to use ChatGPT/Claude/Gemini safely on their actual documents.",
+      "bullets": [
+        "What to paste, what to redact (PII handling)",
+        "The 10 grounded prompts (in the Personalization Pack)",
+        "How to spot when the AI is wrong about IDEA",
+        "Why this is a draft, not a final"
+      ],
+      "artifacts_referenced": ["personalization_prompts"]
+    }
+  ],
+  "estimated_pages": 80,
+  "estimated_templates": 14,
+  "estimated_checklists": 6,
+  "creation_timeline": "3 weeks"
+}

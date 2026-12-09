@@ -1,0 +1,15 @@
+{
+  "run_id": "2026-05-04_105727_discover",
+  "mode": "discover",
+  "niche": null,
+  "max_weeks": 3,
+  "min_score": 18,
+  "with_personalization": false,
+  "model_provider": "agentic",
+  "constraints": {
+    "format_candidates": ["playbook", "template_library", "notion_system", "sop", "checklist_pack", "decision_framework"],
+    "price_range_usd": [49, 249]
+  },
+  "started_at": "2026-05-04T10:57:27Z",
+  "executor": "Claude (agentic KPF)"
+}

@@ -1,0 +1,90 @@
+{
+  "niche": "DIY IEP advocacy for parents",
+  "alternatives": [
+    {
+      "name": "Wrightslaw: From Emotions to Advocacy (book)",
+      "category": "course",
+      "price": "$20-25",
+      "weaknesses": [
+        "300+ pages of dense reference text",
+        "Not action-oriented for the next-meeting parent",
+        "No fill-in templates or scripts",
+        "No personalization or AI angle"
+      ]
+    },
+    {
+      "name": "Master IEP Coach mentorship (Catherine Whitcher)",
+      "category": "course",
+      "price": "$564/yr (12x$47)",
+      "weaknesses": [
+        "Aimed at training future advocates, not panicked parents in week-of-meeting mode",
+        "High commitment of time and money",
+        "Not a take-home toolkit"
+      ]
+    },
+    {
+      "name": "Rise Educational Advocacy on-demand courses",
+      "category": "course",
+      "price": "varies",
+      "weaknesses": [
+        "Video-heavy",
+        "No included letter/email template library",
+        "Pricing not transparent on landing page"
+      ]
+    },
+    {
+      "name": "Etsy / TPT IEP binder PDFs",
+      "category": "platform",
+      "price": "$5-25",
+      "weaknesses": [
+        "Organizers only — dividers, contact lists, blank meeting notes",
+        "No scripts, decision trees, or PWN templates",
+        "No legal-context teaching"
+      ]
+    },
+    {
+      "name": "Understood.org / state Parent Training & Information (PTI) centers",
+      "category": "free",
+      "price": "Free",
+      "weaknesses": [
+        "Generic across all disabilities and states",
+        "Educational, not action-oriented",
+        "Workshops, not take-home toolkit",
+        "Hard to navigate when you have a meeting Friday"
+      ]
+    },
+    {
+      "name": "Local IEP advocate (hourly)",
+      "category": "service",
+      "price": "$95-300/hr; $1,500-$5,000/case",
+      "weaknesses": [
+        "Out of reach for most middle-income families",
+        "Availability scarce in rural areas",
+        "Quality varies wildly; no certification standard"
+      ]
+    },
+    {
+      "name": "Special education attorney",
+      "category": "consultant",
+      "price": "$300-$500+/hr; $2,000-$5,000+ retainer",
+      "weaknesses": [
+        "Reserved for due-process / litigation",
+        "Massively over-scoped for normal IEP cycle",
+        "Adversarial framing damages parent-school relationship"
+      ]
+    },
+    {
+      "name": "Generic ChatGPT / Claude usage",
+      "category": "software",
+      "price": "$0-20/mo",
+      "weaknesses": [
+        "Parent doesn't know what to ask",
+        "No grounded knowledge of IDEA procedural rules",
+        "Will confidently produce generic letters that miss legal levers (PWN, FAPE, LRE)",
+        "No structured workflow"
+      ]
+    }
+  ],
+  "market_gap_summary": "The market is bimodal: $5-$25 organizers and $500-$5,000 humans. There is no $79-$149 self-serve advocacy playbook that combines (a) plain-English IDEA orientation, (b) a meeting-day script, (c) a fill-in-the-blank template library for letters/PWN/eval requests/goal rewrites, and (d) optional AI personalization that grounds an LLM in the parent's actual evaluation results.",
+  "switching_reason": "Cheaper than an advocate by an order of magnitude, more actionable than a book, more substantive than an Etsy binder, and grounded in real procedural law instead of vibes."
+}

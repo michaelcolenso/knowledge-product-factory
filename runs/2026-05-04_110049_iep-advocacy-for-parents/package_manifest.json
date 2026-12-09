@@ -1,0 +1,73 @@
+{
+  "product_name": "The IEP Meeting Playbook",
+  "version": "1.0.0",
+  "tiers": [
+    {
+      "name": "Basic",
+      "price_usd": 79,
+      "tier": "basic",
+      "included_files": [
+        "draft_product.md",
+        "artifacts/letter_eval_request.md",
+        "artifacts/letter_records_request.md",
+        "artifacts/letter_pwn_request_on_denial.md",
+        "artifacts/letter_iee_request.md",
+        "artifacts/letter_followup_24h.md",
+        "artifacts/letter_state_complaint_starter.md",
+        "artifacts/parent_input_template.md",
+        "artifacts/meeting_day_agenda.md",
+        "artifacts/smart_goal_rewriter.md",
+        "artifacts/iep_redflag_checklist.md",
+        "artifacts/eval_report_checklist.md",
+        "artifacts/dispute_decision_tree.md",
+        "artifacts/evaluation_tracker.csv",
+        "artifacts/binder_index.md"
+      ],
+      "delivery": "Single instant-download ZIP: print/PDF-ready HTML playbook + Markdown source + 14 core templates, letters, checklists, decision tree, and CSV tracker. Lifetime access and 12 months of free updates."
+    },
+    {
+      "name": "Pro",
+      "price_usd": 99,
+      "tier": "pro",
+      "included_files": [
+        "draft_product.md",
+        "artifacts/letter_eval_request.md",
+        "artifacts/letter_records_request.md",
+        "artifacts/letter_pwn_request_on_denial.md",
+        "artifacts/letter_iee_request.md",
+        "artifacts/letter_followup_24h.md",
+        "artifacts/letter_state_complaint_starter.md",
+        "artifacts/parent_input_template.md",
+        "artifacts/meeting_day_agenda.md",
+        "artifacts/smart_goal_rewriter.md",
+        "artifacts/iep_redflag_checklist.md",
+        "artifacts/eval_report_checklist.md",
+        "artifacts/dispute_decision_tree.md",
+        "artifacts/evaluation_tracker.csv",
+        "artifacts/binder_index.md",
+        "artifacts/personalization_prompts.md"
+      ],
+      "delivery": "Single instant-download ZIP: everything in Basic plus the AI Personalization Prompt Pack (10 grounded prompts for ChatGPT, Claude, or Gemini). Lifetime access and 12 months of free updates."
+    }
+  ],
+  "default_tier": "Pro",
+  "delivery_notes": [
+    "Primary distribution: Gumroad (instant download) and direct Stripe-checkout landing page",
+    "Files: print/PDF-ready HTML playbook (exported via `kpf export`), Markdown source for playbook and all letters/templates, and CSV tracker for Google Sheets/Excel/Numbers",
+    "All content versioned — buyers receive update emails when v1.x ships",
+    "US-focused (IDEA / 34 CFR Part 300 / Section 504); strictly educational content, not legal advice",
+    "Refund policy: 30-day no-questions-asked"
+  ],
+  "bonuses": [
+    "Pro tier: AI Personalization Prompt Pack (10 grounded, model-agnostic prompts with PII redaction and legal-safety preamble)"
+  ],
+  "guarantee": "30-day money-back guarantee. Use the playbook, send at least one letter, and if it didn't make you more prepared for your next IEP meeting, reply to your receipt for a full refund and keep the files.",
+  "gate_4_check": {
+    "main_draft_present": true,
+    "support_artifacts_count": 15,
+    "support_artifacts_threshold": 3,
+    "package_manifest_present": true,
+    "decision": "PASS",
+    "notes": "Action-first 9-chapter playbook (Chapters 0-8, ~3,537 words) + 15 support artifacts on disk (6 letters, 3 templates, 3 checklists, 1 decision tree, 1 CSV tracker, 1 AI prompt pack). Launch-ready 2-tier stack (Basic $79 / Pro $99) with every advertised item delivered in the ZIP."
+  }
+}

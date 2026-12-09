@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "pattern": "[niche] paid \"$X\" parents reddit",
+    "outcome": "good",
+    "use_for": "spending signals with concrete dollar anchors"
+  },
+  {
+    "pattern": "[niche] cost hourly worth it",
+    "outcome": "good",
+    "use_for": "hourly-rate anchors + 'worth every penny' satisfaction signals"
+  },
+  {
+    "pattern": "[niche] template printable Etsy digital download",
+    "outcome": "good",
+    "use_for": "establish the floor of self-serve template pricing in a niche"
+  },
+  {
+    "pattern": "[niche] book recommended",
+    "outcome": "good",
+    "use_for": "find reference-tier competitor (e.g., Wrightslaw)"
+  },
+  {
+    "pattern": "[niche] online course $ enroll",
+    "outcome": "good",
+    "use_for": "find course-tier competitor pricing"
+  },
+  {
+    "pattern": "site:reddit.com [terms]",
+    "outcome": "unreliable",
+    "use_for": "not recommended in this environment — 0 results frequently"
+  },
+  {
+    "pattern": "reddit [niche] \"saved my business\" $",
+    "outcome": "poor",
+    "use_for": "too narrow; rephrase as \"[niche] cost worth it parents\""
+  }
+]

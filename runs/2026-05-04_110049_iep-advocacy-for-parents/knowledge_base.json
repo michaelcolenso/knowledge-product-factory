@@ -1,0 +1,83 @@
+{
+  "niche": "DIY IEP advocacy for parents",
+  "facts": [
+    {
+      "claim": "Under IDEA, schools must give Prior Written Notice (PWN) before initiating, changing, or refusing to change identification, evaluation, placement, or FAPE provision.",
+      "support": "34 CFR §300.503; corroborated by Understood, Wrightslaw, A Day In Our Shoes, FinCEN-style federal regulatory practice cited via state SERR manuals.",
+      "confidence": "high",
+      "sources": [
+        "https://www.understood.org/en/articles/prior-written-notice-your-right-to-hear-about-changes",
+        "https://adayinourshoes.com/iep-prior-written-notice-pwn/",
+        "https://serr.disabilityrightsca.org/serr-manual/chapter-4-information-on-iep-process/4-18-what-is-prior-written-notice-pwn/"
+      ]
+    },
+    {
+      "claim": "Parents may request an evaluation in writing at any time; the school must respond by either evaluating (typically within 60 days, varies by state) or refusing in writing with PWN.",
+      "support": "Find Parent Advocates summary; mirrors IDEA evaluation timeline framework.",
+      "confidence": "high",
+      "sources": [
+        "https://findparentadvocates.com/knowledge/what-is-prior-written-notice"
+      ]
+    },
+    {
+      "claim": "Pro IEP advocates charge $50-$300/hr (typical $150-$200; metro specialists $250-$300). Total typical case spend $1,500-$2,250; complex cases $4,000-$5,000.",
+      "support": "Find Parent Advocates 2026 cost guide; A Day In Our Shoes cost guide.",
+      "confidence": "high",
+      "sources": [
+        "https://findparentadvocates.com/blog/real-costs-special-education-advocacy",
+        "https://findparentadvocates.com/blog/how-to-find-iep-advocate-near-you-cost-per-hour",
+        "https://adayinourshoes.com/how-much-does-an-iep-special-education-advocate-cost/"
+      ]
+    },
+    {
+      "claim": "SpEd attorneys charge $300-$500+/hr with retainers $2,000-$5,000+; under IDEA prevailing parents may recover attorneys' fees in due process.",
+      "support": "California Special Needs Law Group fee page; IDEA fee-shifting provision summarized by educationlawyers.com.",
+      "confidence": "high",
+      "sources": [
+        "https://www.csnlg.com/costs/",
+        "https://www.educationlawyers.com/special-education-lawyer-for-parents"
+      ]
+    },
+    {
+      "claim": "Parents can refuse to sign the IEP at the meeting and take it home for review. Signing is not required for the IEP to be implemented in many situations, but refusing/conditional-signing creates a paper trail.",
+      "support": "Multiple parent-advocate primary sources. Practical advice consistent across Wrightslaw, PG County advocates.",
+      "confidence": "high",
+      "sources": [
+        "https://pgcabs.org/2019/10/26/what-i-wish-i-had-known-about-ieps/"
+      ]
+    },
+    {
+      "claim": "Under IDEA, parents can request an Independent Educational Evaluation (IEE) at public expense if they disagree with the school's evaluation; the school must either pay for the IEE or file due process to defend its evaluation.",
+      "support": "34 CFR §300.502; standard SpEd attorney advice.",
+      "confidence": "high",
+      "sources": [
+        "https://www.wrightslaw.com/"
+      ]
+    }
+  ],
+  "decisions": [
+    "Frame all legal content as educational, never as legal advice. Include disclaimer at every chapter and every template.",
+    "Cite federal regulation by section once per claim; do not deep-cite case law (out of scope for a parent product).",
+    "Recommend a local attorney for due process / litigation; do not pretend the playbook substitutes for one.",
+    "Personalization Pack uses prompts that explicitly instruct the LLM to refuse legal-strategy questions and redirect.",
+    "Templates default to neutral, professional tone — adversarial framing damages parent-school relationship.",
+    "Use parents' real language ('I want to leave with at least one written commitment', 'I won't sign today') from the pain map throughout the copy."
+  ],
+  "pitfalls": [
+    "Sounding adversarial too early — most cases are won with calm, paper-trailed persistence, not shouting.",
+    "Promising specific outcomes ('this letter will get your child an aide') instead of process competence.",
+    "State-specific timelines vary — provide federal floor and a state-lookup pointer rather than a state-by-state table that will rot.",
+    "PII in AI prompts — must teach parents to redact names, DOB, and identifying info before pasting evaluations into LLMs.",
+    "UPL (unauthorized practice of law) risk if templates appear to be legal pleadings; keep them as 'parent letters' not 'filings'."
+  ],
+  "contradictions": [
+    {
+      "issue": "Some advocates recommend signing the IEP with 'I disagree with parts' written on it; others say never sign at the meeting at all.",
+      "resolution": "Provide both options as branches in the decision tree. Default recommendation: take it home, sign-with-disagreement only if a written copy and follow-up window aren't being provided."
+    },
+    {
+      "issue": "Audio-recording IEP meetings is legally permitted in some states without school consent (one-party-consent), restricted in others (two-party).",
+      "resolution": "Provide a state lookup checklist and a school-policy request template. Default: notify the team in advance in writing."
+    }
+  ]
+}

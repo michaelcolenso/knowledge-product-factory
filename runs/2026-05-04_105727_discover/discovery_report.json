@@ -1,0 +1,89 @@
+{
+  "run_id": "2026-05-04_105727_discover",
+  "discovery_date": "2026-05-04",
+  "summary": "Scanned several knowledge-product candidate spaces (small-business compliance, parent advocacy, therapist credentialing, STR hosting). The clearest signal — high spend, clear pain, addressable gap, broad audience — is DIY IEP advocacy for parents of children with disabilities. Therapist credentialing is real but already crowded by Alma/Heard/Headway; STR compliance is too localized to package as one product; BOI reporting was largely killed off in March 2025.",
+  "niches": [
+    {
+      "name": "DIY IEP advocacy for parents",
+      "audience": "Parents of K-12 students with IEPs/504s in US public schools",
+      "problem_summary": "Parents face hostile/confused IEP meetings, vague evaluation results, and denied services. Pro advocates charge $75-$300/hr (typical case $500-$2,500, up to $5,000) and SpEd attorneys charge $300-$500/hr with $2,000-$5,000+ retainers. Free resources exist but are generic; few step-by-step playbooks for parents who can't afford a pro.",
+      "format_fit": "playbook + template_library (request letters, meeting scripts, evaluation trackers)",
+      "feasible_in_weeks": 3,
+      "spending_anchors_usd": [95, 150, 200, 300, 500, 1000, 2000, 5000],
+      "evidence_urls": [
+        "https://adayinourshoes.com/how-much-does-an-iep-special-education-advocate-cost/",
+        "https://findparentadvocates.com/blog/real-costs-special-education-advocacy",
+        "https://findparentadvocates.com/blog/how-to-find-iep-advocate-near-you-cost-per-hour",
+        "https://www.csnlg.com/costs/",
+        "https://www.riseeducationaladvocacy.com/blog/iep-special-education-attorney-advocate-coach",
+        "https://www.caspecialneedsadvocacy.com/fees.html",
+        "https://healthunlocked.com/adhd-parents/posts/146668294/cost-of-child-advocate",
+        "https://pgcabs.org/2019/10/26/what-i-wish-i-had-known-about-ieps/"
+      ],
+      "key_quotes": [
+        "Trained and experienced advocates charge $150-$200/hour on average, while specialists in major metro areas charge $250-$300/hour. (findparentadvocates.com)",
+        "A family typically needs an average of 10-15 hours of special education advocacy, which adds up to a typical total cost of $1,500-$2,250. More complicated cases might require additional support, so the cost might exceed $4,000-$5,000. (findparentadvocates.com)",
+        "California Special Needs Law Group charges clients a $2,000 retention fee at the outset. (csnlg.com)",
+        "An advocate charged $95 per hour... they spent a little over $1,000. 'If you can afford it worth every penny.' (healthunlocked.com)",
+        "Never sign your 504 or IEP at the meeting — take it with you and read it over many times. (pgcabs.org)"
+      ],
+      "initial_confidence": "high"
+    },
+    {
+      "name": "Therapist insurance credentialing",
+      "audience": "Solo and small group private-practice therapists getting paneled with insurance",
+      "problem_summary": "Credentialing takes 4-6 months, requires distinct paperwork per payer; commercial reimbursement $80-$160/session. Heavy spend on services and platforms.",
+      "format_fit": "playbook + payer trackers",
+      "feasible_in_weeks": 3,
+      "spending_anchors_usd": [125, 1140],
+      "evidence_urls": [
+        "https://www.simplepractice.com/blog/insurance-credentialing-for-therapists/",
+        "https://www.mentalyc.com/blog/insurance-credentialing-for-therapists",
+        "https://helloalma.com/for-providers/resources/insurance-credentialing-checklist-therapists/"
+      ],
+      "key_quotes": [
+        "Alma costs $125 monthly or $1,140 annually. (choosingtherapy.com)",
+        "Mental health credentialing may take as long as 4-6 months. (theraplatform.com)"
+      ],
+      "initial_confidence": "medium",
+      "notes": "Real opportunity but already saturated by Alma, Headway, Heard, and incumbent checklist content from SimplePractice etc. Differentiation is harder."
+    },
+    {
+      "name": "Short-term rental (Airbnb) local compliance",
+      "audience": "First-time STR hosts in regulated US cities",
+      "problem_summary": "Permits, primary-residence rules, occupancy taxes vary by city/county; failure-to-register fines and listing takedowns common.",
+      "format_fit": "decision_framework + per-city checklists",
+      "feasible_in_weeks": 3,
+      "evidence_urls": [
+        "https://www.lodgify.com/blog/laws-licenses-taxes-short-term-rentals/",
+        "https://truvi.com/blog/airbnb-regulations-by-city/",
+        "https://www.hostaway.com/blog/airbnb-rules-denver/"
+      ],
+      "initial_confidence": "low",
+      "notes": "Localized rules make a single packaged product weak. Per-city versions don't scale in 2-4 weeks. Skip."
+    },
+    {
+      "name": "FinCEN BOI reporting for small business",
+      "audience": "US LLC/Corp owners",
+      "problem_summary": "Was a hot niche in 2024; March 26, 2025 interim final rule exempted domestic entities, leaving only foreign reporting companies.",
+      "format_fit": "deprecated (skip)",
+      "feasible_in_weeks": 1,
+      "evidence_urls": [
+        "https://www.fincen.gov/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us"
+      ],
+      "initial_confidence": "low",
+      "notes": "Niche is largely dead for the obvious US-domestic audience. Skip."
+    }
+  ],
+  "key_insights": [
+    "IEP advocacy has the clearest dollar-anchored spend (multiple $1,000-$5,000 anchors) and a high-emotion / high-stakes purchase context.",
+    "The market gap is sharp: a $0 free-resources tier and a $1,500+ pro-advocate tier with no good $99-$199 self-serve product in between.",
+    "AI multiplier is real: personalized request letters, IEP meeting scripts, and evaluation-result interpretation are templatable + LLM-personalizable.",
+    "Therapist credentialing is real but more crowded; STR and BOI are weaker."
+  ],
+  "recommended_next": {
+    "niche": "DIY IEP advocacy for parents",
+    "mode": "full",
+    "justification": "Clear $1,500-$5,000 spend anchors, urgent emotional pain, identifiable distribution (FB groups, ADHD/autism subreddits, school newsletter cross-promo), and a price-gap that a $79-$129 playbook + templates can fill."
+  }
+}

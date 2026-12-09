@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "niche": "FinCEN BOI reporting for small business",
+    "reason": "Killed March 26, 2025 by FinCEN interim final rule exempting domestic entities. Only foreign-registered reporting companies remain in scope — too narrow for a knowledge product.",
+    "observed_in_run": "2026-05-04_105727_discover",
+    "evidence_url": "https://www.fincen.gov/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us"
+  },
+  {
+    "niche": "Short-term rental (Airbnb) local compliance",
+    "reason": "Permits and rules vary by city/county. A single packaged product can't credibly cover all jurisdictions; per-city versions don't scale to a 2-4 week build.",
+    "observed_in_run": "2026-05-04_105727_discover"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "product": "The IEP Meeting Playbook — Personalization Pack",
+  "summary": "An optional add-on that lets parents use ChatGPT, Claude, or Gemini to personalize any of the 14 templates from the playbook against their actual evaluation, IEP, and meeting notes. Bundled into the Pro tier; sold separately at $39.",
+  "input_fields": [
+    {"name": "child_grade", "type": "string", "required": true, "redaction": "none — grade level only"},
+    {"name": "state", "type": "string", "required": false, "use": "for procedural-timeline framing only; LLM is instructed not to make state-specific procedural claims unverifiable from the parent's Procedural Safeguards"},
+    {"name": "concern_summary", "type": "text", "required": true, "use": "specific observations + outside-provider info"},
+    {"name": "school_eval_excerpt", "type": "text", "required": false, "redaction": "child name, parent name, school name, DOB redacted to grade level"},
+    {"name": "current_iep_section", "type": "text", "required": false, "redaction": "as above"},
+    {"name": "meeting_notes", "type": "text", "required": false, "redaction": "as above"},
+    {"name": "specific_refusal", "type": "text", "required": false, "use": "feeds the PWN-request and Disagreement letters"}
+  ],
+  "generation_logic": {
+    "preamble": "Universal preamble (shared across all 10 prompts) instructs the LLM to: produce a parent letter not a legal pleading; use neutral tone; cite federal regulations only when relevant; refuse legal-strategy questions and redirect to a SpEd attorney; not promise outcomes; not cite case law; restrict state-specific claims to those traceable to Procedural Safeguards.",
+    "per_prompt_logic": [
+      "Each prompt is anchored to a specific letter or artifact in the playbook.",
+      "Each prompt enumerates required and optional input fields.",
+      "Each prompt specifies output format (e.g., 'a single letter, under 400 words')",
+      "Each prompt includes a fallback: if context insufficient, ask up to 3 clarifying questions before drafting."
+    ],
+    "model_neutrality": "Prompts are model-agnostic and tested against Claude, ChatGPT, and Gemini. Parent uses whichever they have access to."
+  },
+  "outputs": [
+    "Personalized Initial Evaluation Request letter",
+    "Personalized Records Request letter",
+    "Personalized Parent Input Statement",
+    "SMART Goal rewrite for a specific proposed goal",
+    "Personalized Pre-Meeting Agenda email",
+    "Personalized 24-Hour Follow-Up email",
+    "Personalized Disagreement letter on a specific IEP section",
+    "Personalized PWN Request on Refusal",
+    "Personalized IEE Request letter",
+    "State Complaint draft (parent verifies state-specific form before filing)"
+  ],
+  "update_strategy": {
+    "v1_to_v1.1": "Quarterly review of prompts against changes in IDEA / 34 CFR Part 300 and any major state regulatory shifts.",
+    "model_drift": "Re-test each prompt against latest GPT, Claude, Gemini once per quarter; update preamble if hallucination patterns shift.",
+    "buyer_communication": "Email update to all buyers when prompts change; version number on the prompt-pack PDF (e.g., v1.2-2026-Q3)."
+  },
+  "guardrails": [
+    "No case citations.",
+    "No outcome promises.",
+    "No legal strategy advice — redirect to attorney.",
+    "Redaction instructions on every prompt and on the cover page of the pack.",
+    "Disclaimer: 'Educational. Not legal advice.' on the pack and on each generated draft."
+  ],
+  "skip_conditions": [
+    "Buyer chooses Basic tier (no Personalization Pack)",
+    "Buyer indicates they don't use AI tools — playbook + templates remain useful standalone"
+  ]
+}

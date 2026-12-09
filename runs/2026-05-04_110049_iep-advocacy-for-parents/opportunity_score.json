@@ -1,0 +1,29 @@
+{
+  "niche": "DIY IEP advocacy for parents",
+  "scores": {
+    "spending_clarity": 5,
+    "information_gap": 5,
+    "urgency": 4,
+    "create_feasibility": 5,
+    "ai_multiplier": 4
+  },
+  "spending_score": 5,
+  "pain_score": 5,
+  "competition_score": 4,
+  "total_score": 23,
+  "decision": "CREATE",
+  "confidence": "high",
+  "rationale": "Spend evidence is concrete and bimodal ($15 organizer floor, $150-$300/hr advocate, $2,000+ attorney retainers, $1,500-$5,000/case). Information gap is severe and procedural (PWN, evaluation timelines, SMART goals, refusing to sign on the day). Urgency is meeting-driven and recurring (every IEP cycle). Feasibility is high because the product is mostly templates+scripts that map to a known process (IDEA + 504). AI multiplier is real: personalize PWN-request letters, agendas, and goal-rewrite drafts grounded in the child's eval text.",
+  "justification": {
+    "spending_clarity": "5: Multiple anchored $ amounts at $1,000, $2,000, $4,500 documented from primary sources.",
+    "information_gap": "5: PWN, FAPE, LRE, evaluation timelines, prior-written-notice-on-refusal — all under-known by parents per Wrightslaw, A Day In Our Shoes, Find Parent Advocates.",
+    "urgency": "4: Recurring annual IEP cycle + triennial reevals, plus crisis-mode escalations on denial of services. Not 100% time-sensitive, but every parent has a real next meeting.",
+    "create_feasibility": "5: Maps to a known process; deliverable is templates + a 60-90 page playbook + checklists. 3-week build.",
+    "ai_multiplier": "4: Strong fit for personalized PWN/eval-request letters, goal-rewrite drafts, and meeting-day briefs. Slight risk: must clearly disclaim that output is not legal advice."
+  },
+  "key_insights": [
+    "Score of 23/25 sits well above the 18 PASS threshold.",
+    "The bimodal price gap is the single strongest case for creating in the $79-$149 band.",
+    "Risk: regulatory/legal framing must be carefully worded to avoid UPL (unauthorized practice of law) concerns. Stay 'educational, not legal advice.'"
+  ]
+}
