@@ -1,0 +1,93 @@
+{
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "alternatives": [
+    {
+      "name": "TrailBlazer6 Free HubSpot Audit Template",
+      "category": "free",
+      "price": "Free",
+      "weaknesses": [
+        "Only 6 high-level revenue checks (24 manual inputs)",
+        "No property, workflow, list, or integration dependency audit",
+        "No pre-deletion backup/rollback SOP or 30-day cleanup sprint plan",
+        "No client-ready executive readout report template"
+      ],
+      "url": "https://trailblazer6.com/hubspot-audit-template/"
+    },
+    {
+      "name": "Koalify Free HubSpot Audit Checklist",
+      "category": "free",
+      "price": "Free",
+      "weaknesses": [
+        "Static blog table you must copy-paste yourself",
+        "No automated weighted health scoring or marketing-contact billing waste calculator",
+        "No dependency-safe retirement order or stakeholder sign-off templates",
+        "Built as a lead magnet for Koalify's deduplication app"
+      ],
+      "url": "https://koalify.io/blog/hubspot-audit-checklist"
+    },
+    {
+      "name": "Hubjoy & RevSchema Free RevOps Resource Hubs",
+      "category": "free",
+      "price": "Free",
+      "weaknesses": [
+        "Fragmented individual blog guides and top-of-funnel diagnostics designed to sell $3k-$10k/mo agency retainers",
+        "Not packaged as a cohesive end-to-end audit-to-cleanup operating system"
+      ],
+      "url": "https://www.hubjoy.co/resources"
+    },
+    {
+      "name": "Etsy HubSpot Audit Printable PDFs",
+      "category": "template",
+      "price": "$18.20-$28",
+      "weaknesses": [
+        "Static printable PDF self-assessment only",
+        "No interactive Excel/Google Sheets scoring workbook, no HubSpot export-to-audit workflow, no cleanup runbook"
+      ],
+      "url": "https://www.etsy.com/listing/4525094608/hubspot-crm-setup-contact-properties"
+    },
+    {
+      "name": "Salesgevity HubSpot Audit (Gumroad)",
+      "category": "template",
+      "price": "$199.99",
+      "weaknesses": [
+        "Priced at the top of the self-serve band ($199.99) inside a generalist salesperson store",
+        "Not focused on dependency-safe cleanup sequencing, marketing-contact billing savings, or consultant white-label executive readouts"
+      ],
+      "url": "https://salesgevity.gumroad.com/"
+    },
+    {
+      "name": "Howly (HubSpot Workflow Audit App)",
+      "category": "software",
+      "price": "$79-$99/mo Pro | $319-$399/mo Agency",
+      "weaknesses": [
+        "Recurring monthly SaaS subscription ($948-$4,788/yr) for a job many SMBs run once or twice a year",
+        "Workflow-focused only; requires Professional or Enterprise Hub",
+        "White-label client audit reports locked behind the $399/mo Agency tier"
+      ],
+      "url": "https://jetstack.ai/resources/blog/best-hubspot-portal-audit-tools/"
+    },
+    {
+      "name": "HubSpot Portal Audit by Revenue Hub Latam",
+      "category": "software",
+      "price": "$490/portal one-time ($200 re-audit)",
+      "weaknesses": [
+        "$490 per single portal (expensive for freelancers auditing multiple client portals)",
+        "Requests broad write/archive/delete OAuth permissions that B2B IT/security teams often reject",
+        "Automated scan misses business-context discovery interviews and stakeholder governance sign-off"
+      ],
+      "url": "https://jetstack.ai/resources/blog/best-hubspot-portal-audit-tools/"
+    },
+    {
+      "name": "HubSpot Solutions Partner Agencies (Sidekick, GuidexCRM, Profoundly Pros)",
+      "category": "service",
+      "price": "$950-$11,000+ per audit",
+      "weaknesses": [
+        "10x-100x more expensive than a self-serve operating system",
+        "3-4 week turnaround and typically pitched to upsell $3k-$15k/mo ongoing retainers"
+      ],
+      "url": "https://profound.ly/pricing/portal-audit-or-health-check"
+    }
+  ],
+  "market_gap_summary": "Free blog checklists (Koalify, TrailBlazer6) stop at shallow tables without scoring math, billing-waste calculators, dependency-safe retirement order, or executive readouts. Meanwhile, automated SaaS scanners cost $490/portal or $399/mo for white-label reports and trigger IT OAuth pushback, and agency audits cost $3,500-$11,000. There is a wide, validated $79-$149 B2B company-card gap for a one-time, zero-OAuth, complete HubSpot Portal Audit & Safe Cleanup Operating System.",
+  "switching_reason": "One-time B2B expense ($79 in-house / $149 consultant white-label) with zero OAuth security risk, zero recurring SaaS bill, an interactive Excel/Sheets 6-pillar scoring + Marketing Contact Billing Waste Calculator, a dependency-safe cleanup runbook (backup -> data model -> properties -> workflows -> reports), an executive readout report template, and optional zero-PII metadata AI prompts."
+}

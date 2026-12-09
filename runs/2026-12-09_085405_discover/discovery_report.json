@@ -1,0 +1,92 @@
+{
+  "run_id": "2026-12-09_085405_discover",
+  "discovery_date": "2026-12-09",
+  "summary": "Evaluated 5 non-regulated B2B operational niches using live 2026 search data under post-IEP adversarial guardrails (zero UPL/50-state legal liability, verified direct self-serve digital comps in $49-$299+, and honest free-competitor audits). HubSpot portal audit & RevOps cleanup emerged as the clear #1 winner: verified $199.99 Gumroad comp, $79-$399/mo audit apps, $490/portal one-time audit tool, $3,000-$11,000 agency audit proposals, acute recurring r/hubspot pain, and zero legal/medical liability. MSP QBR, Contractor WIP, and Agency Onboarding failed the free/commoditized-comp filter.",
+  "niches": [
+    {
+      "name": "HubSpot portal audit and RevOps cleanup",
+      "audience": "In-house B2B RevOps/Marketing Ops managers inheriting messy portals and freelance HubSpot consultants/small agencies",
+      "problem_summary": "Inherited HubSpot portals accumulate hundreds of empty properties, fragile undocumented workflows, bloated marketing-contact billing tiers, and untrusted dashboards. Agencies charge $3,000-$11,000 for audits; SaaS audit tools charge $79-$399/mo or $490/portal with broad OAuth permissions; free blog checklists lack dependency-safe cleanup order, billing-waste calculators, and client-ready executive readouts.",
+      "format_fit": "playbook + audit_workbook_xlsx + cleanup_sops + exec_readout_kit + zero_pii_metadata_ai_prompts",
+      "feasible_in_weeks": 3,
+      "direct_self_serve_comps_usd": [28, 199.99, 490],
+      "agency_service_anchors_usd": [790, 950, 3500, 5600, 11000],
+      "evidence_urls": [
+        "https://salesgevity.gumroad.com/",
+        "https://profound.ly/pricing/portal-audit-or-health-check",
+        "https://www.sidekickstrategies.com/pricing",
+        "https://guidexcrm.com/pricing/",
+        "https://jetstack.ai/resources/blog/best-hubspot-portal-audit-tools/",
+        "https://www.reddit.com/r/hubspot/comments/1s4r3ei/whats_your_process_for_cleaning_up_a_hubspot/",
+        "https://www.reddit.com/r/hubspot/comments/1wn2wna/one_hubspot_cleanup_rule_weve_learned_the_hard/"
+      ],
+      "initial_confidence": "high",
+      "verdict": "PROCEED_TO_VALIDATE"
+    },
+    {
+      "name": "B2B SaaS first security questionnaire manual response kit",
+      "audience": "Seed/Series A B2B SaaS founders and CTOs facing enterprise vendor security questionnaires",
+      "problem_summary": "Enterprise deals stall on 200-row SIG/CAIQ security questionnaires; compliance automation platforms (Sprinto, Vanta, Drata) cost thousands per year. However, an indie kit already launched on Reddit in Oct 2026 at $39 (62-page guide + 8-tab XLSX), and security/compliance representations carry contractual misstatement liability.",
+      "format_fit": "playbook + xlsx_workbook",
+      "feasible_in_weeks": 3,
+      "direct_self_serve_comps_usd": [39],
+      "evidence_urls": [
+        "https://www.reddit.com/r/SideProject/comments/1wv00zx/i_made_a_manual_securityquestionnaire_response/",
+        "https://www.complyjet.com/blog/security-questionnaires"
+      ],
+      "initial_confidence": "medium",
+      "verdict": "SKIP — $39 indie comp already sets low price anchor and AI GRC tools aggressively compete"
+    },
+    {
+      "name": "Residential remodeling and trade contractor job-costing & WIP spreadsheets",
+      "audience": "Small residential remodelers and general contractors",
+      "problem_summary": "Contractors lose margin to poor job costing and over/under billing, but Etsy is saturated with $19-$29.98 templates (median $19 per RankHero Dec 2026) and ServiceTitan, FinTruction, and NexusDataWorks give away free Excel WIP schedules.",
+      "format_fit": "spreadsheet_bundle",
+      "feasible_in_weeks": 2,
+      "direct_self_serve_comps_usd": [19, 29.98],
+      "evidence_urls": [
+        "https://www.rankhero.com/keywords/contractor-estimate-template",
+        "https://www.servicetitan.com/templates/construction/wip-schedule",
+        "https://fintruction.com/construction-templates/construction-wip-schedule-template"
+      ],
+      "initial_confidence": "low",
+      "verdict": "REJECT — commoditized at $19 on Etsy + strong free Excel WIP downloads"
+    },
+    {
+      "name": "MSP QBR, pricing calculator & client onboarding SOP kit",
+      "audience": "Small Managed Service Providers (MSPs)",
+      "problem_summary": "MSPs need structured QBRs and onboarding SOPs, but QBR Studio (ungated PPTX+Word+Excel+PDF), SherpaDesk, Trio.so (free Word+Excel onboarding), and NinjaOne (free MSP pricing calculator) flood the market with ungated free kits.",
+      "format_fit": "template_library",
+      "feasible_in_weeks": 2,
+      "direct_self_serve_comps_usd": [0],
+      "evidence_urls": [
+        "https://qbrstudio.com/templates/qbr-template",
+        "https://www.sherpadesk.com/blog/msp-qbr-template",
+        "https://www.trio.so/blog/msp-onboarding-checklist",
+        "https://www.reddit.com/r/SmallMSP/comments/1mm7xx2/msp_profitability_excel_spreadsheet/"
+      ],
+      "initial_confidence": "low",
+      "verdict": "REJECT — high-quality ungated free PPTX/Word/Excel packs destroy $79-$199 self-serve margin"
+    },
+    {
+      "name": "Generic B2B agency client onboarding & scope-creep kit",
+      "audience": "Small digital agencies and freelancers",
+      "problem_summary": "Scope creep and chaotic onboarding hurt agency margins, but Gumroad and VIP Graphics are crowded with generic $19-$49 Notion/Canva/Excel kits and agency buyers expect niche-specific deliverables.",
+      "format_fit": "notion_system + sop",
+      "feasible_in_weeks": 2,
+      "evidence_urls": [
+        "https://driftime.gumroad.com/l/client-onboarding-kit-for-notion",
+        "https://harryazrot.gumroad.com/l/scopeguard-agency-profit",
+        "https://vip.graphics/shop/client-onboarding-bundle/"
+      ],
+      "initial_confidence": "low",
+      "verdict": "REJECT — crowded generic Notion/Gumroad category with weak differentiation"
+    }
+  ],
+  "key_insights": [
+    "Checking ungated free competitors upfront immediately disqualified MSP QBRs and Contractor WIP templates before wasting build cycles.",
+    "HubSpot portal audit & cleanup has verified self-serve digital spend up to $199.99 (Gumroad) and $490/portal (audit tools), anchored against $3,000-$11,000 agency audits and $800-$3,600/mo HubSpot billing waste.",
+    "Zero UPL/50-state statutory/medical risk: HubSpot is one global SaaS platform with official public documentation, and AI prompts can operate strictly on metadata exports with zero customer PII."
+  ],
+  "initial_confidence": "high"
+}

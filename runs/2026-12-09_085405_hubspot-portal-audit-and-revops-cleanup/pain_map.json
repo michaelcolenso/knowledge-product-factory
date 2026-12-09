@@ -1,0 +1,66 @@
+{
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "core_question": "How do I safely audit and clean up an inherited, messy HubSpot portal—properties, workflows, billing tiers, and broken reports—without breaking live revenue processes or spending $3,500–$11,000 on an agency?",
+  "patterns": [
+    {
+      "type": "frustration",
+      "quote": "Inherited 13 years of HubSpot mess (50k contacts). Need advice on using n8n + AI for a massive cleanup.",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1soywmu/inherited_13_years_of_hubspot_mess_50k_contacts/",
+      "frequency_estimate": 80
+    },
+    {
+      "type": "money_risk",
+      "quote": "One HubSpot cleanup rule we've learned the hard way: don't delete a workflow just because it looks old... A workflow might not be enrolling contacts anymore, but its actions can still be referenced by another process... avoids the much bigger problem of discovering later that something important was quietly relying on it.",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1wn2wna/one_hubspot_cleanup_rule_weve_learned_the_hard/",
+      "frequency_estimate": 75
+    },
+    {
+      "type": "information_gap",
+      "quote": "What's your process for cleaning up a HubSpot portal you inherited?",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1s4r3ei/whats_your_process_for_cleaning_up_a_hubspot/",
+      "frequency_estimate": 80
+    },
+    {
+      "type": "information_gap",
+      "quote": "Comprehensive HubSpot Audit Sheet? I work for an agency.",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1m5kwkq/comprehensive_hubspot_audit_sheet/",
+      "frequency_estimate": 70
+    },
+    {
+      "type": "frustration",
+      "quote": "If your team has stopped trusting the dashboards, nobody remembers why half the workflows exist, and every new request starts with 'be careful, that might break something,' you're in good company.",
+      "source": "Pivot SLC Blog",
+      "url": "https://blog.pivotslc.com/how-to-clean-up-a-messy-hubspot-portal",
+      "frequency_estimate": 85
+    },
+    {
+      "type": "money_risk",
+      "quote": "Why does every portal turn into a mess?? ... one audit I did found 272 empty properties. 249 were safe to...",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1xbu7mx/why_does_every_portal_turn_into_a_mess/",
+      "frequency_estimate": 75
+    },
+    {
+      "type": "money_risk",
+      "quote": "Downgrading HubSpot Marketing Contacts (2026) - stuck ... contact tier so the bill creeps as your list grows.",
+      "source": "r/hubspot & r/CRMSoftware",
+      "url": "https://www.reddit.com/r/hubspot/comments/1x3451o/downgrading_hubspot_marketing_contacts_2026_stuck/",
+      "frequency_estimate": 70
+    }
+  ],
+  "current_workarounds": [
+    "Asking r/hubspot for ad-hoc cleanup checklists and building a scratch spreadsheet over 2-5 days",
+    "Paying $3,000-$11,000 to a HubSpot Solutions Partner agency for a one-time audit + roadmap",
+    "Downloading lightweight free agency lead-gen checklists (6-check spreadsheets or HTML tables) that omit dependency mapping and safe deletion SOPs",
+    "Buying $79-$399/mo SaaS audit apps or $490/portal OAuth scanners that require broad admin scopes security teams block",
+    "Doing nothing out of fear of breaking live workflows and silently overpaying for bloated marketing contact tiers and unused seats"
+  ],
+  "time_wasted": "2-5 full days just to audit a mid-sized portal (koalify.io); 2-4 weeks for a 10,000-contact cleanup (blog.thalox.com; profound.ly)",
+  "money_risked": "$3,000-$11,000 in agency audit fees, plus $2,400-$12,000+/yr in bloated HubSpot marketing-contact tiers ($800-$3,600/mo plans) and unused $50-$150/mo seats, plus broken lead routing/attribution if dependencies are deleted recklessly",
+  "emotional_state": "Overwhelmed inheriting someone else's undocumented CRM mess; anxious that deleting an 'unused' property or workflow will silently break sales routing or executive reporting",
+  "ideal_solution_language": "A comprehensive HubSpot audit sheet and dependency-order cleanup playbook (data model -> properties -> workflows -> reports) that maps what's safe to retire without breaking anything and produces a clean executive action plan"
+}

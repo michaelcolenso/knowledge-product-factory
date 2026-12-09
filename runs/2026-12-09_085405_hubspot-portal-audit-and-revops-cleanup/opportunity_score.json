@@ -1,0 +1,26 @@
+{
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "scores": {
+    "spending_clarity": 5,
+    "information_gap": 4,
+    "urgency": 4,
+    "create_feasibility": 5,
+    "ai_multiplier": 4
+  },
+  "total": 22,
+  "decision": "CREATE",
+  "confidence": "high",
+  "rationale": "Strong, verified B2B willingness to pay across BOTH self-serve digital products/tools ($28 Etsy, $199.99 Gumroad, $79-$399/mo Howly, $490/portal scan) AND high-ticket services ($3,000-$11,000 Profoundly/Sidekick proposals), plus immediate SaaS billing savings ($800-$3,600/mo HubSpot plans). Unlike IEP advocacy, this niche has zero UPL/50-state statutory/medical liability, one global platform specification (HubSpot), corporate-card buyers, and zero-PII AI leverage on metadata exports. Deducted 1 point on information_gap because free top-of-funnel checklists exist (Koalify, TrailBlazer6), meaning differentiation must come from a real formula-driven audit & billing-waste workbook, dependency-safe retirement SOPs, and executive readout deliverables.",
+  "justification": {
+    "spending_clarity": "5/5: Multiple direct self-serve digital comps ($199.99 Gumroad, $490/portal scan, $79-$399/mo Howly with 200+ installs) plus verified 2026 agency audit proposals ($3,000-$11,000) and direct HubSpot renewal waste ($800-$3,600/mo).",
+    "information_gap": "4/5: Free surface checklists exist (honestly accounted for), but practitioners repeatedly get stuck on dependency-safe deletion order (properties -> workflows -> lists -> reports), marketing-contact billing cleanup, and turning findings into an executive roadmap.",
+    "urgency": "4/5: Triggered by high-urgency B2B events: new RevOps hire inheriting a broken portal, pre-renewal HubSpot contact-tier bill shock, or CRO/board distrusting pipeline dashboards.",
+    "create_feasibility": "5/5: Single global SaaS platform (HubSpot) with public documentation; zero UPL/clinical/50-state legal liability; deliverable is a concrete operational playbook + formula-driven .xlsx/.csv workbooks + SOPs + executive readout deck + zero-PII AI prompts buildable in 2-3 weeks.",
+    "ai_multiplier": "4/5: Genuine, safe AI multiplier operating exclusively on HubSpot metadata exports (property schema CSVs, workflow inventory names, lifecycle stage definitions) to flag redundant fields, standardize naming conventions, and draft executive summaries with ZERO customer PII."
+  },
+  "key_insights": [
+    "Scores 22/25 even under strict post-IEP anti-inflation rubric (explicitly deducting for free checklists and verifying direct digital spend).",
+    "Dual monetization tiers map cleanly to real buyer willingness to pay: In-House Ops ($79-$99) and Consultant / Agency White-Label Edition ($149) competing directly against $399/mo white-label SaaS tools.",
+    "Compliant, non-hostile distribution: LinkedIn RevOps teardowns, SEO/YouTube search ('how to audit a messy HubSpot portal', 'cut HubSpot marketing contact bill'), Gumroad/Marketplace search, and RevOps newsletters."
+  ]
+}

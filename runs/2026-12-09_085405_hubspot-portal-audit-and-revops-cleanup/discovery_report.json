@@ -1,0 +1,108 @@
+{
+  "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "discovery_date": "2026-12-09",
+  "summary": "B2B RevOps managers inheriting messy HubSpot portals and freelance HubSpot consultants face high-stakes operational debt: hundreds of unused properties, undocumented workflows with hidden dependencies, bloated marketing-contact billing tiers, and broken reporting. Live 2026 evidence confirms direct digital spend ($199.99 Gumroad audit, $79-$399/mo audit apps, $490 one-time portal scan) alongside $3,000-$11,000 agency audit proposals.",
+  "communities": [
+    {
+      "name": "r/hubspot",
+      "type": "reddit",
+      "member_count": null,
+      "relevance": "High"
+    },
+    {
+      "name": "r/revops",
+      "type": "reddit",
+      "member_count": null,
+      "relevance": "High"
+    },
+    {
+      "name": "HubSpot Community & Solutions Partner Ecosystem",
+      "type": "forum",
+      "member_count": null,
+      "relevance": "High"
+    },
+    {
+      "name": "RevOps Co-op & LinkedIn RevOps Communities",
+      "type": "other",
+      "member_count": null,
+      "relevance": "High"
+    }
+  ],
+  "spending_signals_found": [
+    {
+      "quote": "HubSpot Audit for Sales, Service & Marketing Hub — $199.99",
+      "source": "Gumroad (Salesgevity)",
+      "url": "https://salesgevity.gumroad.com/",
+      "amount_usd": 199.99,
+      "purchase_type": "template",
+      "job_to_be_done": "Run a structured multi-hub HubSpot portal audit without hiring an agency",
+      "satisfaction": "neutral"
+    },
+    {
+      "quote": "HubSpot Portal Audit (Revenue Hub Latam): a full audit is $490 per portal one-time, and a re-audit $200.",
+      "source": "Jetstack AI (Best HubSpot Portal Audit Tools 2026)",
+      "url": "https://jetstack.ai/resources/blog/best-hubspot-portal-audit-tools/",
+      "amount_usd": 490,
+      "purchase_type": "tool",
+      "job_to_be_done": "Generate a 6-pillar portal health score and prioritized risk report in Excel/PowerPoint",
+      "satisfaction": "neutral"
+    },
+    {
+      "quote": "Howly maps HubSpot workflows on one canvas, scores workflow health... Pro $99/mo ($79/mo annual); Agency $399/mo ($319/mo annual). White-label branded audit reports on the Agency plan only. 200+ installs, 5.0 from 27 reviews.",
+      "source": "Jetstack AI (Best HubSpot Portal Audit Tools 2026)",
+      "url": "https://jetstack.ai/resources/blog/best-hubspot-portal-audit-tools/",
+      "amount_usd": 99,
+      "amount_range": "79-399/mo",
+      "purchase_type": "tool",
+      "job_to_be_done": "Audit HubSpot workflows and generate white-label client audit reports",
+      "satisfaction": "happy"
+    },
+    {
+      "quote": "Median proposals run from $5,600 for teams of 1 to 10 people to $15,500 for teams of 1,000+ people. Across all of them, Pros typically propose between $5,000 and $15,000, with a median of $10,000 ($11,000 US median).",
+      "source": "Profoundly (Real HubSpot Audit Proposals 2026)",
+      "url": "https://profound.ly/pricing/portal-audit-or-health-check",
+      "amount_usd": 10000,
+      "amount_range": "5600-15500",
+      "purchase_type": "service",
+      "job_to_be_done": "Audit and diagnose a live HubSpot portal",
+      "satisfaction": "neutral"
+    }
+  ],
+  "pain_patterns_found": [
+    {
+      "type": "frustration",
+      "quote": "Inherited 13 years of HubSpot mess (50k contacts). Need advice on using n8n + AI for a massive cleanup.",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1soywmu/inherited_13_years_of_hubspot_mess_50k_contacts/",
+      "frequency_estimate": 80
+    },
+    {
+      "type": "money_risk",
+      "quote": "One HubSpot cleanup rule we've learned the hard way: don't delete a workflow just because it looks old... checking what else depends on them... avoids the much bigger problem of discovering later that something important was quietly relying on it.",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1wn2wna/one_hubspot_cleanup_rule_weve_learned_the_hard/",
+      "frequency_estimate": 75
+    },
+    {
+      "type": "information_gap",
+      "quote": "Comprehensive HubSpot Audit Sheet? I work for an agency.",
+      "source": "r/hubspot",
+      "url": "https://www.reddit.com/r/hubspot/comments/1m5kwkq/comprehensive_hubspot_audit_sheet/",
+      "frequency_estimate": 70
+    },
+    {
+      "type": "time_loss",
+      "quote": "A database with 10,000 contacts typically takes 2-4 weeks for a thorough cleanup, including audit, deduplication, standardization, and enrichment.",
+      "source": "Thalox Blog",
+      "url": "https://blog.thalox.com/how-to-clean-up-your-hubspot-crm",
+      "frequency_estimate": 75
+    }
+  ],
+  "key_insights": [
+    "Dual high-WTP B2B buyer: (1) newly hired RevOps/Marketing Ops managers inheriting a broken portal on a corporate card, and (2) freelance HubSpot consultants/agencies packaging $1,500-$5,000 client audits.",
+    "Direct ROI lever: HubSpot Marketing Hub Professional ($800-$890/mo) and Enterprise ($3,600/mo) contact-tier & seat billing waste pays back a $99-$149 audit toolkit on the very first billing cycle.",
+    "Zero OAuth / broad-write-permission friction: automated audit tools like Revenue Hub Latam ($490) request broad archive/delete scopes that security teams block, creating a clean opening for a read-only manual + metadata-export system."
+  ],
+  "initial_confidence": "high"
+}

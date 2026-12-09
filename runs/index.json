@@ -1,0 +1,18 @@
+[
+  {
+    "run_id": "2026-12-09_085405_discover",
+    "mode": "discover",
+    "niche": null,
+    "status": "initialized",
+    "path": "runs/2026-12-09_085405_discover",
+    "updated_at": "2026-12-09T08:54:05.149043+00:00"
+  },
+  {
+    "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+    "mode": "validate",
+    "niche": "HubSpot portal audit and RevOps cleanup",
+    "status": "initialized",
+    "path": "runs/2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+    "updated_at": "2026-12-09T08:54:06.000872+00:00"
+  }
+]

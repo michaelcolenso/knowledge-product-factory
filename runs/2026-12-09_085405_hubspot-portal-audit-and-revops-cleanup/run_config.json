@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+  "mode": "validate",
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "target_audience": "B2B RevOps managers, in-house HubSpot admins who inherited messy portals, and freelance HubSpot consultants",
+  "constraints": {
+    "max_creation_weeks": 3,
+    "allowed_formats": [
+      "playbook",
+      "template_library",
+      "notion_system",
+      "checklist_pack"
+    ],
+    "price_floor": 79,
+    "price_ceiling": 199
+  },
+  "min_score": 18,
+  "strict_mode": true,
+  "with_personalization": true,
+  "created_at": "2026-12-09T08:54:05.995707+00:00"
+}
