@@ -291,3 +291,19 @@ def test_gate_5_flags_placeholders_and_unverified_social_proof(tmp_path: Path) -
     assert not g5_strict.passed
     assert any("[support@]" in i for i in g5_strict.issues)
 
+
+def test_empty_scaffolded_launch_dir_does_not_trigger_gate_5(tmp_path: Path) -> None:
+    run_dir = tmp_path / "run_discover_init"
+    (run_dir / "artifacts").mkdir(parents=True)
+    (run_dir / "launch_assets").mkdir(parents=True)
+    write_json(run_dir / "run_config.json", {"mode": "discover"})
+    write_json(
+        run_dir / "discovery_report.json",
+        {"niche": "test", "key_insights": ["Insight"]},
+    )
+
+    report = check_run(run_dir, strict=True)
+    assert report.passed
+    assert report.gates == []
+
+
