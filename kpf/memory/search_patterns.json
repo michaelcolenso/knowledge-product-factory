@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "pattern": "\"[niche]\" template OR toolkit OR spreadsheet site:gumroad.com OR site:lemonsqueezy.com OR \"$\"",
+    "purpose": "Verify direct self-serve digital product spend in the $49-$299 band (not just human service pricing)",
+    "status": "recommended"
+  },
+  {
+    "pattern": "free \"[niche]\" templates OR checklist OR guide",
+    "purpose": "Audit free direct competitors honestly before scoring information_gap",
+    "status": "recommended"
+  },
+  {
+    "pattern": "\"[niche]\" agency OR consultant audit cost \"$\"",
+    "purpose": "Establish B2B service anchor pricing for ROI framing",
+    "status": "recommended"
+  },
+  {
+    "pattern": "\"[niche]\" spreadsheet OR SOP OR playbook \"worth it\" OR \"looking for\"",
+    "purpose": "Surface direct buyer demand for self-serve operational toolkits",
+    "status": "recommended"
+  }
+]

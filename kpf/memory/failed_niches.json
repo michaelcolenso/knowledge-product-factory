@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "run_id": "2026-05-04_105727_discover_boi",
+    "niche": "FinCEN BOI reporting for small business",
+    "reason": "March 26, 2025 FinCEN interim final rule exempted domestic US entities, eliminating core market demand.",
+    "decision": "REJECT",
+    "recorded_at": "2026-05-04"
+  },
+  {
+    "run_id": "2026-05-04_105727_discover_str",
+    "niche": "Short-term rental (Airbnb) local compliance",
+    "reason": "Hyper-localized city/county regulations cannot be cleanly packaged into a single national product in 2-4 weeks.",
+    "decision": "REJECT",
+    "recorded_at": "2026-05-04"
+  },
+  {
+    "run_id": "2026-05-04_110049_iep-advocacy-for-parents",
+    "niche": "DIY IEP advocacy for parents",
+    "initial_score": 23,
+    "adversarial_revised_score": 15.5,
+    "decision": "PIVOT",
+    "reason": "Adversarial audit caught severe federal/50-state legal-accuracy and UPL risks (stay-put, non-consent states, eval clocks, 504 vs IDEA, recording laws), omitted free direct letter competitors (A Day In Our Shoes, Wrightslaw.com, Understood), zero anonymous E-E-A-T for high-stakes consumer trust, and broken distribution assumptions (school-staff dominated r/specialed, clinician kickback ethics). Kept archived on branch products/iep-advocacy.",
+    "recorded_at": "2026-12-09"
+  }
+]

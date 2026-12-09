@@ -157,3 +157,17 @@ Stop immediately and report to the user if:
 - Any required gate fails with no honest recovery path.
 - Opportunity score is `< 14` (`REJECT`).
 - Live searches after 3+ distinct query angles still show no real buyer spending.
+
+---
+
+## Adversarial Pre-Launch Guardrails (Lessons from Memory)
+
+Before shipping any product above `$49`, run an independent **adversarial audit** covering:
+
+1. **Avoid UPL / 50-State Statutory / Clinical Landmines:** Unless a licensed subject-matter attorney/clinician is reviewing and signing off on the product, **do not score `create_feasibility >= 4`** on legal-procedural, medical, or tax-filing niches. Prefer **B2B operational, software/RevOps, financial/estimating spreadsheet, and agency/freelancer workflow niches** where buyers pay on a company card for speed and structure.
+2. **Prove Self-Serve Digital Spend (Not Just Human Services):** A bimodal gap (`$15` organizer vs. `$2,000` human service) is *not* enough on its own—buyers may be paying for human presence, not static templates. Verify at least **2 direct self-serve digital product comps** selling in the `$49–$299` band AND honestly map **free direct competitors** (blogs, templates, official docs).
+3. **Zero Phantom Cross-References & Zero Tier Leakage:** Every template, checklist, or track mentioned in `draft_product.md` or `faq.md` must exist in `artifacts/`. Export separate tier bundles (`kpf export --format zip --tier basic` / `--tier pro`) so lower tiers never advertise higher-tier add-ons as included.
+4. **Non-Technical Buyer Packaging:** Ship `START_HERE.html` + formatted print/PDF-ready HTML (`kpf export --format zip`) and clean spreadsheets/templates; never leak internal `package_manifest.json` into buyer ZIPs.
+5. **No Pre-Launch Fake Social Proof:** Never write `"most popular"` or `"Most buyers choose..."` before real unit sales exist.
+6. **AI Prompt Pack Safety:** Every prompt pack must include a full PII redaction checklist, an explicit warning to disable model training / never upload raw sensitive PDFs, and self-contained prompts (no double copy-paste friction).
+

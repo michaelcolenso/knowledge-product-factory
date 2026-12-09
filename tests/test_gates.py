@@ -270,3 +270,24 @@ def test_existing_bootstrap_discovery_run_passes() -> None:
     report = check_run(bootstrap)
     assert report.passed
     assert report.mode == "discover"
+
+
+def test_gate_5_flags_placeholders_and_unverified_social_proof(tmp_path: Path) -> None:
+    run_dir = tmp_path / "run_g5_hygiene"
+    _create_full_passing_run(run_dir)
+    write_text(
+        run_dir / "launch_assets" / "sales_page.md",
+        "# Sales Page\nPro (most popular)\nContact [support@]\n",
+    )
+
+    non_strict = check_run(run_dir, strict=False)
+    g5 = next(g for g in non_strict.gates if g.gate_id == "gate_5_launch")
+    assert g5.passed
+    assert any("[support@]" in w for w in g5.warnings)
+    assert any("most popular" in w for w in g5.warnings)
+
+    strict = check_run(run_dir, strict=True)
+    g5_strict = next(g for g in strict.gates if g.gate_id == "gate_5_launch")
+    assert not g5_strict.passed
+    assert any("[support@]" in i for i in g5_strict.issues)
+

@@ -20,6 +20,10 @@ def export_run(
         "-f",
         help="Export format: zip | html | md",
     ),
+    tier: Annotated[
+        str | None,
+        typer.Option("--tier", "-t", help="Optional package tier name (e.g., basic, pro)"),
+    ] = None,
     output: Annotated[
         Path | None,
         typer.Option("--output", "-o", help="Custom output file path"),
@@ -29,20 +33,31 @@ def export_run(
         "--include-launch",
         help="Include launch_assets/ inside ZIP export",
     ),
+    include_manifest: bool = typer.Option(
+        False,
+        "--include-manifest",
+        help="Include internal package_manifest.json in ZIP (debug only; omitted by default)",
+    ),
 ) -> None:
-    """Build a real buyer-ready ZIP bundle, print-ready HTML playbook, or compiled Markdown file."""
+    """Build a buyer-ready ZIP bundle, print-ready HTML playbook, or compiled Markdown file."""
     fmt_lower = fmt.lower()
     try:
         if fmt_lower == "zip":
-            out = export_zip(run_path, output, include_launch=include_launch)
+            out = export_zip(
+                run_path,
+                output,
+                tier=tier,
+                include_launch=include_launch,
+                include_manifest=include_manifest,
+            )
         elif fmt_lower == "html":
-            out = export_html(run_path, output)
+            out = export_html(run_path, output, tier=tier)
         elif fmt_lower in {"md", "markdown"}:
-            out = export_markdown(run_path, output)
+            out = export_markdown(run_path, output, tier=tier)
         else:
             console.print(f"[red]Unsupported format '{fmt}'. Use zip, html, or md.[/red]")
             raise typer.Exit(code=2)
-    except FileNotFoundError as exc:
+    except (FileNotFoundError, ValueError) as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
 
