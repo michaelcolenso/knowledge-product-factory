@@ -84,7 +84,9 @@ def test_cli_export_zip_html_and_markdown(tmp_path: Path) -> None:
     assert html_res.exit_code == 0, html_res.output
     html_file = run_dir / "exports" / "credentialing-playbook.html"
     assert html_file.is_file()
-    assert "<h1>Credentialing Playbook</h1>" in html_file.read_text(encoding="utf-8")
+    html_text = html_file.read_text(encoding="utf-8")
+    # Cover header shows title once; duplicate leading H1 stripped from body
+    assert html_text.count("<h1>Credentialing Playbook</h1>") == 1
 
     md_res = runner.invoke(app, ["export", str(run_dir), "--format", "md"])
     assert md_res.exit_code == 0, md_res.output
@@ -97,11 +99,86 @@ def test_cli_export_zip_html_and_markdown(tmp_path: Path) -> None:
     assert zip_file.is_file()
     with zipfile.ZipFile(zip_file) as zf:
         names = set(zf.namelist())
+        assert "START_HERE.html" in names
         assert "README.md" in names
         assert "playbook/draft_product.md" in names
         assert "playbook/credentialing-playbook.html" in names
         assert "artifacts/checklist.md" in names
+        assert "printable/checklist.html" in names
         assert "launch_assets/sales_page.md" in names
+        # Internal manifest must NOT leak into buyer ZIP by default
+        assert "package_manifest.json" not in names
+
+
+def test_cli_export_tier_filtering_prevents_pro_leakage(tmp_path: Path) -> None:
+    run_dir = tmp_path / "run_tiered"
+    write_text(run_dir / "draft_product.md", "# Ops Playbook\n\n## Core\nContent.\n")
+    write_text(run_dir / "artifacts" / "sop.md", "# SOP\nSteps.\n")
+    write_text(run_dir / "artifacts" / "prompts.md", "# Pro Prompts\nPrompt 1.\n")
+    write_json(
+        run_dir / "artifact_manifest.json",
+        {
+            "items": [
+                {
+                    "name": "Core SOP",
+                    "file_name": "artifacts/sop.md",
+                    "purpose": "Standard process",
+                    "format": "markdown",
+                },
+                {
+                    "name": "Pro Prompts",
+                    "file_name": "artifacts/prompts.md",
+                    "purpose": "AI add-on",
+                    "format": "markdown",
+                },
+            ]
+        },
+    )
+    write_json(
+        run_dir / "package_manifest.json",
+        {
+            "product_name": "Ops Playbook",
+            "version": "1.0.0",
+            "tiers": [
+                {
+                    "name": "Basic",
+                    "tier": "basic",
+                    "price_usd": 79,
+                    "included_files": ["draft_product.md", "artifacts/sop.md"],
+                },
+                {
+                    "name": "Pro",
+                    "tier": "pro",
+                    "price_usd": 99,
+                    "included_files": [
+                        "draft_product.md",
+                        "artifacts/sop.md",
+                        "artifacts/prompts.md",
+                    ],
+                },
+            ],
+        },
+    )
+
+    basic_res = runner.invoke(app, ["export", str(run_dir), "--format", "zip", "--tier", "basic"])
+    assert basic_res.exit_code == 0, basic_res.output
+    basic_zip = run_dir / "exports" / "ops-playbook-basic_bundle.zip"
+    with zipfile.ZipFile(basic_zip) as zf:
+        names = set(zf.namelist())
+        assert "artifacts/sop.md" in names
+        assert "artifacts/prompts.md" not in names
+        assert "printable/prompts.html" not in names
+        assert "prompts.md" not in zf.read("START_HERE.html").decode("utf-8")
+        assert "prompts.md" not in zf.read("playbook/ops-playbook.html").decode("utf-8")
+
+
+def test_slugify_trims_at_word_boundary() -> None:
+    from kpf.utils.slug import slugify
+
+    assert (
+        slugify("The IEP Meeting Playbook: Walk In Prepared, Walk Out Ready", max_length=40)
+        == "the-iep-meeting-playbook-walk-in"
+    )
 
 
 def test_memory_update_deduplicates_and_ignores_unscored_launch_runs(tmp_path: Path) -> None:

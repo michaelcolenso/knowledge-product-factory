@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "format": "operational_toolkit_and_spreadsheets",
+    "fit_when": "B2B/SMB/agency buyer purchasing on a business expense budget for immediate time-saving calculators, audit sheets, SOPs, and templates — zero UPL/medical liability",
+    "target_price_band_usd": [
+      79,
+      199
+    ],
+    "notes": "Preferred over legal-adjacent consumer advocacy playbooks unless backed by a licensed SME co-author."
+  },
+  {
+    "format": "legal_adjacent_consumer_playbook",
+    "fit_when": "Only viable with a named, credentialed SME/attorney co-author and state-level legal vetting",
+    "observed_in": [
+      "2026-05-04_110049_iep-advocacy-for-parents"
+    ],
+    "outcome": "pivoted_after_adversarial_audit",
+    "notes": "Anonymous static Markdown bundles face high UPL/accuracy risk and free nonprofit/advocate competition."
+  }
+]

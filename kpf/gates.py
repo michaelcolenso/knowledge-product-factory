@@ -285,7 +285,7 @@ def evaluate_gate_4_artifacts(run_dir: Path, cfg: Settings) -> GateCheckResult:
     )
 
 
-def evaluate_gate_5_launch(run_dir: Path) -> GateCheckResult:
+def evaluate_gate_5_launch(run_dir: Path, *, strict: bool = False) -> GateCheckResult:
     criteria = (
         "Target audience, pricing, and channels defined + launch assets (sales page, FAQ, "
         "launch posts) on disk + passing validation report (if present)"
@@ -326,6 +326,8 @@ def evaluate_gate_5_launch(run_dir: Path) -> GateCheckResult:
 
     launch_dir = find_launch_dir(run_dir)
     md_files: list[Path] = []
+    placeholder_tokens = ("[support@]", "TODO:", "TBD", "[INSERT ")
+    social_proof_phrases = ("most popular", "most buyers choose")
     if launch_dir is None:
         issues.append("Missing launch_assets/ (or launch/) directory")
     else:
@@ -339,6 +341,23 @@ def evaluate_gate_5_launch(run_dir: Path) -> GateCheckResult:
             issues.append(f"Missing faq.md in {launch_dir.name}/")
         if not any("launch_post" in n for n in names):
             issues.append(f"Missing launch_posts.md in {launch_dir.name}/")
+
+        for mf in md_files:
+            content = mf.read_text(encoding="utf-8")
+            for token in placeholder_tokens:
+                if token in content:
+                    msg = f"Unresolved placeholder '{token}' in {launch_dir.name}/{mf.name}"
+                    if strict:
+                        issues.append(msg)
+                    else:
+                        warnings.append(msg)
+            lowered = content.lower()
+            for phrase in social_proof_phrases:
+                if phrase in lowered:
+                    warnings.append(
+                        f"Verify pre-launch social proof '{phrase}' in "
+                        f"{launch_dir.name}/{mf.name} (remove if 0 units sold)"
+                    )
 
     val_path = run_dir / "validation_report.json"
     if val_path.exists():
@@ -435,7 +454,7 @@ def check_run(
         elif gate_num == 4:
             report.gates.append(evaluate_gate_4_artifacts(run_dir, cfg))
         elif gate_num == 5:
-            report.gates.append(evaluate_gate_5_launch(run_dir))
+            report.gates.append(evaluate_gate_5_launch(run_dir, strict=strict))
 
     return report
 
