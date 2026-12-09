@@ -1,0 +1,50 @@
+{
+  "product": "The HubSpot Portal Audit & Safe Cleanup System — Zero-PII Metadata AI Prompt Pack",
+  "summary": "8 self-contained, model-neutral LLM prompts (ChatGPT, Claude, or Gemini) operating exclusively on structural HubSpot metadata exports (property schemas, workflow names/folders, pipeline stage definitions, and aggregate dashboard scores) with zero customer PII.",
+  "input_fields": [
+    {
+      "name": "property_metadata_csv",
+      "type": "table",
+      "required": true,
+      "use": "Columns from Settings > Properties > Export all properties (Object, Label, Internal Name, Type, Group, Fill Rate, Usages)",
+      "redaction": "Structural schema metadata only — zero customer contact rows or emails"
+    },
+    {
+      "name": "workflow_inventory",
+      "type": "table",
+      "required": false,
+      "use": "Workflow Name, Object, Status, Last Enrolled, Error Count, Trigger/Action summary",
+      "redaction": "Remove any personal employee/customer names if present in titles"
+    },
+    {
+      "name": "pipeline_stage_definitions",
+      "type": "text",
+      "required": false,
+      "use": "Deal stage names, probabilities, and required stage properties",
+      "redaction": "Definitions only — no deal records or prospect names"
+    },
+    {
+      "name": "aggregate_dashboard_metrics",
+      "type": "table",
+      "required": false,
+      "use": "0-100 Health Score, pillar percentages, and aggregate billing savings from Executive_Dashboard",
+      "redaction": "Anonymize company name if using consumer LLM tiers"
+    }
+  ],
+  "generation_logic": {
+    "self_contained_design": "Every prompt embeds its own role, zero-PII refusal guardrail, output schema, and verification reminder — zero double copy-paste friction.",
+    "tool_hygiene": "Pack opens with explicit step-by-step instructions to disable consumer model training (ChatGPT Data Controls / Temporary Chat, Claude privacy settings, Gemini Apps Activity) and never paste customer CSVs or screenshots.",
+    "model_neutrality": "Plain-text Markdown output designed for ChatGPT, Claude, or Gemini."
+  },
+  "outputs": [
+    "Synonym property consolidation & archival tables",
+    "Standardized property labels, groups, and draft descriptions",
+    "Workflow folder taxonomy & naming map",
+    "Workflow quarantine dependency risk ratings",
+    "Deal pipeline & lifecycle stage gate audit",
+    "Dependency-ordered 30-day Jira/Linear/Asana sprint tickets",
+    "1-page CRO/CFO executive readout memo",
+    "1-page internal 'Rules of the Portal' governance policy"
+  ],
+  "update_strategy": "Review HubSpot UI paths and prompt formatting semi-annually as HubSpot updates Data Management and Automation menus."
+}

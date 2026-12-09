@@ -1,0 +1,59 @@
+{
+  "product_name": "The HubSpot Portal Audit & Safe Cleanup System",
+  "version": "1.0.0",
+  "tiers": [
+    {
+      "name": "In-House Ops Edition",
+      "price_usd": 79,
+      "tier": "in-house",
+      "included_files": [
+        "draft_product.md",
+        "artifacts/hubspot_audit_and_billing_workbook.xlsx",
+        "artifacts/sop_backup_and_rollback.md",
+        "artifacts/template_stakeholder_discovery.md",
+        "artifacts/checklist_billing_audit.md",
+        "artifacts/sop_dependency_cleanup.md",
+        "artifacts/checklist_workflow_quarantine.md",
+        "artifacts/sop_duplicate_merge_safety.md",
+        "artifacts/template_naming_governance.md",
+        "artifacts/ai_metadata_prompts.md"
+      ],
+      "delivery": "Instant ZIP download containing START_HERE.html, formatted print/PDF-ready HTML playbook + Markdown source, 8-tab formula-driven Excel/Google Sheets workbook (.xlsx), printable HTML + Markdown SOPs/checklists, and Zero-PII Metadata AI Prompt Pack. Single-company license; 12 months of free updates."
+    },
+    {
+      "name": "Consultant / Agency White-Label Edition",
+      "price_usd": 149,
+      "tier": "consultant",
+      "included_files": [
+        "draft_product.md",
+        "artifacts/hubspot_audit_and_billing_workbook.xlsx",
+        "artifacts/sop_backup_and_rollback.md",
+        "artifacts/template_stakeholder_discovery.md",
+        "artifacts/checklist_billing_audit.md",
+        "artifacts/sop_dependency_cleanup.md",
+        "artifacts/checklist_workflow_quarantine.md",
+        "artifacts/sop_duplicate_merge_safety.md",
+        "artifacts/template_naming_governance.md",
+        "artifacts/ai_metadata_prompts.md",
+        "artifacts/consultant_executive_readout.md",
+        "artifacts/consultant_executive_readout.docx",
+        "artifacts/consultant_scoping_and_proposal.md",
+        "artifacts/consultant_scoping_and_proposal.docx",
+        "artifacts/consultant_cleanup_handoff_kit.md",
+        "artifacts/consultant_cleanup_handoff_kit.docx"
+      ],
+      "delivery": "Instant ZIP download containing everything in the In-House Ops Edition PLUS 3 ready-to-brand white-label client-delivery templates in editable .docx (Microsoft Word / Google Docs), printable HTML, and Markdown (Executive Readout Report, Fixed-Price Scoping & Proposal Kit, and 30-Day Cleanup Sprint SOW & Retainer Handoff). Commercial white-label license for unlimited client audits; 12 months of free updates."
+    }
+  ],
+  "default_tier": "in-house",
+  "delivery_notes": [
+    "Exported cleanly per tier via `kpf export --format zip --tier in-house` and `--tier consultant` (zero cross-tier leakage, zero internal manifest in buyer ZIPs)",
+    "Every ZIP includes clickable START_HERE.html, print/PDF-ready HTML playbook, browser-printable HTML versions of every SOP/checklist, editable Markdown sources, and the native 8-tab .xlsx workbook",
+    "Independent operational product — not affiliated with or endorsed by HubSpot, Inc.",
+    "Refund policy: 30-day no-questions-asked refund"
+  ],
+  "bonuses": [
+    "Separate Fictional Demo tab ('Example_Scored_Audit') inside the .xlsx workbook showing a realistic completed 42-check audit without contaminating blank working tabs"
+  ],
+  "guarantee": "30-day no-questions-asked refund. Run the billing audit or 42-check scorecard; if it doesn't save you hours or surface actionable fixes, reply to your Gumroad receipt within 30 days for a full refund."
+}

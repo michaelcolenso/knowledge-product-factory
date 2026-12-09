@@ -1,0 +1,40 @@
+{
+  "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+  "completion_date": "2026-12-09",
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "mode": "full",
+  "final_status": "SUCCESS",
+  "opportunity_score": 22,
+  "decision": "CREATE",
+  "what_worked": [
+    "Applying post-IEP adversarial guardrails during discovery immediately disqualified MSP QBRs, Contractor WIP spreadsheets, and generic Agency onboarding kits where free/cheap comps destroyed margin.",
+    "Verifying every HubSpot UI path, billing update date, workflow 90-day restore rule, and irreversible merge rule directly against 2026 official HubSpot Knowledge Base docs eliminated accuracy blind spots.",
+    "Building a real 8-tab formula-driven .xlsx workbook with a clearly separated Fictional Demo tab delivers unmistakable B2B company-card value far beyond static Markdown.",
+    "Upgraded kpf export --tier produced cleanly isolated In-House ($79) and Consultant ($149) ZIP bundles with START_HERE.html, printable/*.html, and zero leaked internal JSON."
+  ],
+  "what_didnt_work": [
+    "Initial image generation quota hit a rate limit on a second call, requiring Pillow post-processing to fix the cover's version bar to v1.0 and add the independent-toolkit micro-disclaimer cleanly.",
+    "Initial draft shipped escaped dollar signs (\\$) and tight Python-Markdown lists without preceding blank lines or 4-space nested indentation, plus a missing Create date > 365d safeguard on the 12-month inactivity filter — all caught and resolved by the independent adversarial RevOps audit before launch."
+  ],
+  "surprises": [
+    "Dogfooding `kpf init` + `kpf check` caught a real bug where an empty scaffolded `launch_assets/` directory falsely triggered Gate 5 — immediately fixed on main in PR #10.",
+    "HubSpot automated OAuth audit tools ($490/portal or $399/mo Agency) have real IT/security permission friction, making a zero-OAuth manual + metadata-export toolkit a sharper selling angle than expected.",
+    "Running an independent read-only RevOps practitioner audit before export caught high-severity domain and rendering bugs (Create date filter, bundled minimum seat rules, CSV blank-cell rollback caveat, literal \\$ escapes, and collapsed Python-Markdown lists) that deterministic schema checks alone do not catch."
+  ],
+  "lessons_learned": [
+    "B2B operational SaaS ecosystems with direct SaaS billing-waste ROI (e.g., HubSpot marketing contact tiers + unused paid seats) create vastly cleaner, lower-liability, higher-WTP knowledge products than legal-adjacent consumer advocacy niches.",
+    "Zero-PII AI prompt packs that operate strictly on exported structural metadata (property schemas, workflow names) deliver real AI leverage without consumer privacy or UPL risk.",
+    "Never use KaTeX \\$ escaping inside repository Markdown files, always put a blank line before lists with 4-space nested indentation for Python-Markdown HTML rendering, and always deliver consultant white-label templates in brandable .docx alongside Markdown/HTML."
+  ],
+  "memory_updates": {
+    "search_patterns": [
+      "\"hubspot portal audit\" agency cost \"$\" OR freelance revops",
+      "\"hubspot\" \"audit\" tool OR software pricing \"$\" \"portalpilot\" OR \"insycle\" OR \"koalify\" OR \"supered\"",
+      "\"hubspot\" \"marketing contacts\" set as non-marketing billing cycle next month update date knowledge.hubspot.com"
+    ]
+  },
+  "recommendations_for_future": [
+    "Always run an independent adversarial subagent audit before publishing any finished KPF kit.",
+    "Consider companion Salesforce or RevOps Migration editions only after validating first 20-50 real sales on this HubSpot kit."
+  ]
+}

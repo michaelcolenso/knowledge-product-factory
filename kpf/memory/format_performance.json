@@ -16,5 +16,13 @@
     ],
     "outcome": "pivoted_after_adversarial_audit",
     "notes": "Anonymous static Markdown bundles face high UPL/accuracy risk and free nonprofit/advocate competition."
+  },
+  {
+    "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+    "format": "playbook",
+    "niche": "HubSpot portal audit and RevOps cleanup",
+    "price_usd": 79.0,
+    "opportunity_score": 22,
+    "recorded_at": "2026-12-09T09:20:45.933543+00:00"
   }
 ]

@@ -18,5 +18,20 @@
     "pattern": "\"[niche]\" spreadsheet OR SOP OR playbook \"worth it\" OR \"looking for\"",
     "purpose": "Surface direct buyer demand for self-serve operational toolkits",
     "status": "recommended"
+  },
+  {
+    "pattern": "\"hubspot portal audit\" agency cost \"$\" OR freelance revops",
+    "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+    "niche": "HubSpot portal audit and RevOps cleanup"
+  },
+  {
+    "pattern": "\"hubspot\" \"audit\" tool OR software pricing \"$\" \"portalpilot\" OR \"insycle\" OR \"koalify\" OR \"supered\"",
+    "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+    "niche": "HubSpot portal audit and RevOps cleanup"
+  },
+  {
+    "pattern": "\"hubspot\" \"marketing contacts\" set as non-marketing billing cycle next month update date knowledge.hubspot.com",
+    "run_id": "2026-12-09_085405_hubspot-portal-audit-and-revops-cleanup",
+    "niche": "HubSpot portal audit and RevOps cleanup"
   }
 ]

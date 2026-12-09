@@ -1,0 +1,38 @@
+{
+  "product": "The HubSpot Portal Audit & Safe Cleanup System",
+  "audience": "In-house B2B RevOps/Marketing Ops managers inheriting messy HubSpot portals and freelance HubSpot consultants/agencies delivering fixed-price audits",
+  "channels": [
+    "Gumroad listing (instant ZIP download, business invoice)",
+    "Direct landing page (sales_page.md)",
+    "LinkedIn organic RevOps teardowns and HubSpot billing/workflow mechanics posts",
+    "YouTube & SEO tutorials targeting 'how to audit an inherited HubSpot portal' and 'cut HubSpot marketing contact bill'",
+    "Free ungated lead magnet ('The 15-Minute HubSpot Billing & Workflow Leak Check') driving email opt-in",
+    "RevOps newsletters & HubSpot practitioner communities (value-first, rule-compliant)"
+  ],
+  "pricing": {
+    "in_house_usd": 79,
+    "consultant_usd": 149,
+    "default_tier": "in-house"
+  },
+  "assets": [
+    {"name": "Sales page", "path": "launch_assets/sales_page.md"},
+    {"name": "Gumroad listing", "path": "launch_assets/gumroad_listing.md"},
+    {"name": "Lead magnet (15-Min Billing & Workflow Leak Check)", "path": "launch_assets/lead_magnet.md"},
+    {"name": "Launch posts (5 value-first RevOps posts)", "path": "launch_assets/launch_posts.md"},
+    {"name": "FAQ", "path": "launch_assets/faq.md"},
+    {"name": "Objection handling", "path": "launch_assets/objection_handling.md"},
+    {"name": "Gumroad 16:9 cover art (v1.0)", "path": "launch_assets/cover.jpg"}
+  ],
+  "lead_magnet": {
+    "name": "The 15-Minute HubSpot Billing & Workflow Leak Check",
+    "promise": "Surface hidden marketing-contact billing waste, empty custom properties, dormant paid seats, and risky unused workflows in 15 minutes with zero OAuth risk.",
+    "conversion_path": "Free ungated guide -> email opt-in -> In-House Ops ($79) or Consultant White-Label ($149)"
+  },
+  "first_30_days_plan": [
+    "Day -3 to -1: Upload exported in-house ($79) and consultant ($149) ZIP bundles + v1.0 cover.jpg to Gumroad and publish lead magnet page",
+    "Day 1-7: Publish Post 1 (1-contact billing rule) & Post 2 (30-day workflow quarantine) on LinkedIn + companion SEO/YouTube walkthrough",
+    "Day 8-14: Publish Post 3 (6-stage dependency order) & Post 4 (zero-PII metadata AI prompts); recruit 5-10 RevOps practitioners for v1.0 feedback",
+    "Day 15-21: Publish Post 5 (consultant white-label pitch) targeting freelance HubSpot pros",
+    "Day 22-30: Incorporate early buyer feedback into v1.1 and add verified practitioner quotes to sales_page.md"
+  ]
+}

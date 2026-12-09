@@ -1,0 +1,100 @@
+{
+  "niche": "HubSpot portal audit and RevOps cleanup",
+  "facts": [
+    {
+      "claim": "Exceeding a HubSpot marketing contact tier by even one contact automatically upgrades the subscription to the next tier; billing reflects the highest marketing contact count during the period.",
+      "support": "HubSpot Knowledge Base — Understand marketing contacts billing (updated Nov 19, 2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/account/understand-marketing-contacts-billing"
+      ]
+    },
+    {
+      "claim": "Setting contacts as non-marketing does not take effect immediately; it takes effect on the account's monthly update date (1st of each month for annual plans; monthly renewal day for monthly plans), and tier downgrades generally apply only at renewal upon request.",
+      "support": "HubSpot Knowledge Base — Understand marketing contacts billing & Set contacts as non-marketing (2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/account/understand-marketing-contacts-billing",
+        "https://knowledge.hubspot.com/records/set-contacts-as-non-marketing",
+        "https://carloscalle.com/hubspot-marketing-contacts/"
+      ]
+    },
+    {
+      "claim": "Setting a Maximum marketing contacts cap under Account & Billing > Marketing Contacts prevents automatic tier upgrades by defaulting excess new contacts to non-marketing.",
+      "support": "HubSpot Knowledge Base — Understand marketing contacts billing (Nov 19, 2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/account/understand-marketing-contacts-billing"
+      ]
+    },
+    {
+      "claim": "Exporting all properties via Settings > Properties > Export all properties produces a metadata spreadsheet containing property name, internal name, type, description, group, options, creator, usages count, fill rate, last updated time, and update source — containing zero customer contact PII.",
+      "support": "HubSpot Knowledge Base — Organize, delete, and export properties (Jun 11, 2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/properties/organize-and-export-properties"
+      ]
+    },
+    {
+      "claim": "HubSpot automatically groups unused workflows in a separate Unused Workflows tab, and deleted workflows remain restorable for 90 days before permanent deletion.",
+      "support": "HubSpot Knowledge Base — Manage your unused workflows & Delete and restore workflows (Aug 3, 2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/workflows/manage-your-unused-workflows",
+        "https://knowledge.hubspot.com/workflows/delete-and-restore-workflows"
+      ]
+    },
+    {
+      "claim": "Merged duplicate records in HubSpot (via Data Management > Data Quality > Manage Duplicates) CANNOT be reverted; native CSV record exports do not automatically restore associations and full activity timelines on re-import.",
+      "support": "HubSpot Knowledge Base — Review and manage duplicate records (Oct 23, 2026) and Oravify portal cleanup guide (Dec 2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/records/manage-duplicate-records",
+        "https://oravify.com/blog/hubspot-cleanup-or-start-over/"
+      ]
+    },
+    {
+      "claim": "Manage Duplicates supports up to 10,000 pairs on Professional/Enterprise subscriptions; Data Hub Professional/Enterprise adds custom duplicate rules, daily alerts, and merge-history audit logs. Rejected duplicate pairs can be undone within 14 days.",
+      "support": "HubSpot Knowledge Base — Use data quality tools (Jul 20, 2026) & Review and manage duplicate records (Oct 23, 2026).",
+      "confidence": "high",
+      "urls": [
+        "https://knowledge.hubspot.com/data-management/use-data-quality-tools",
+        "https://knowledge.hubspot.com/records/manage-duplicate-records",
+        "https://www.grorapidlabs.com/guides/hubspot-duplicate-cleanup"
+      ]
+    },
+    {
+      "claim": "Safe HubSpot cleanup follows strict 6-stage dependency order: Backup -> Billing Stops -> Data Model -> Workflow Quarantine -> Properties -> Duplicates & Reporting.",
+      "support": "Pivot SLC (Sep 2026), MergeYourData, and r/hubspot practitioner consensus (2026).",
+      "confidence": "high",
+      "urls": [
+        "https://blog.pivotslc.com/how-to-clean-up-a-messy-hubspot-portal",
+        "https://www.mergeyourdata.com/hubspot-cleanup",
+        "https://www.reddit.com/r/hubspot/comments/1wn2wna/one_hubspot_cleanup_rule_weve_learned_the_hard/"
+      ]
+    }
+  ],
+  "decisions": [
+    "Explicitly disclaim independent status: 'Independent operational guide. Not affiliated with, endorsed by, or sponsored by HubSpot, Inc. HubSpot is a registered trademark of HubSpot, Inc.'",
+    "Separate fictional demo data into a dedicated tab ('Example_Scored_Audit') inside the .xlsx workbook so buyers never confuse demo metrics with their live portal.",
+    "Strictly enforce zero-PII design in the AI Prompt Pack: every prompt operates exclusively on structural metadata (property schemas, workflow names, stage definitions) and includes an explicit 'disable model training / never paste contact records' guardrail.",
+    "Ship two cleanly separated tiers via kpf export --tier: In-House Ops ($79) and Consultant / Agency White-Label ($149) with zero cross-tier leakage."
+  ],
+  "pitfalls": [
+    "Deleting workflows solely because recent enrollment count is 0 without checking whether other workflows, lists, reports, or external webhooks depend on them.",
+    "Bulk merging duplicates without first backing up record IDs, properties, and deal/company associations — merges are permanent.",
+    "Setting contacts as non-marketing AFTER the monthly update date and assuming the contact tier drops immediately mid-term.",
+    "Assuming native HubSpot CSV exports act as a full 1-click portal backup (associations and engagements/activities require separate handling or dedicated backup tools).",
+    "Cleaning up HubSpot before verifying subscription tier differences (Starter vs. Professional vs. Enterprise vs. Data Hub feature availability)."
+  ],
+  "contradictions": [
+    {
+      "issue": "Some blogs claim you can immediately cut your HubSpot invoice by setting contacts to non-marketing mid-contract.",
+      "resolution": "Clarify exact official HubSpot rules: non-marketing changes take effect on the monthly update date (preventing future overage upgrades), while lowering a contracted tier generally takes effect only at renewal upon request."
+    },
+    {
+      "issue": "Some consultants recommend rebuilding a messy HubSpot portal from scratch vs. cleaning in place.",
+      "resolution": "Include a concrete Clean-in-Place vs. Rebuild decision matrix in Chapter 0/4 (clean in place is almost always faster and cheaper unless the core object model or historical attribution is irredeemably broken)."
+    }
+  ]
+}

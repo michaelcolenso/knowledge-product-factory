@@ -1,0 +1,131 @@
+{
+  "product_title": "The HubSpot Portal Audit & Safe Cleanup System",
+  "subtitle": "Audit any messy portal in 48 hours, cut billing waste before renewal, and clean up properties, duplicates, and workflows without breaking live revenue.",
+  "sections": [
+    {
+      "title": "Chapter 0: Start Here — Pick Your 48-Hour or 30-Day Track",
+      "goal": "Orient both in-house RevOps managers and freelance consultants immediately with a clear quick-start decision tree, scope boundaries (independent unofficial guide; not affiliated with HubSpot, Inc.), and exact file map.",
+      "bullets": [
+        "Quick-Start Decision Tree: Pre-Renewal Billing Fire (90 min) vs. Inherited Messy Portal (48-hr audit + 30-day sprint) vs. Freelance Client Audit Delivery",
+        "Why automated OAuth scanners and naive deletions break portals",
+        "Complete Kit Map linking every chapter 1:1 to exact files in the bundle"
+      ],
+      "artifacts_referenced": [
+        "artifacts/hubspot_audit_and_billing_workbook.xlsx",
+        "artifacts/template_stakeholder_discovery.md"
+      ]
+    },
+    {
+      "title": "Chapter 1: Pre-Flight Safety — Backups, Read-Only Rules & Stakeholder Discovery",
+      "goal": "Prevent irreversible data loss and capture business context before touching a single setting.",
+      "bullets": [
+        "Why HubSpot native CSV exports are a safety net, not a 1-click undo (associations and activity timelines caveat)",
+        "Exact pre-cleanup backup protocol: records + associations, Settings > Properties > Export all properties, workflow screenshots/inventories, marketing contact snapshot",
+        "The 30-minute stakeholder discovery interview (CRO, Marketing Lead, Sales Manager, CS) before opening Settings"
+      ],
+      "artifacts_referenced": [
+        "artifacts/sop_backup_and_rollback.md",
+        "artifacts/template_stakeholder_discovery.md"
+      ]
+    },
+    {
+      "title": "Chapter 2: The 6-Pillar HubSpot Portal Health Audit (42 Verifiable Checks)",
+      "goal": "Execute a repeatable, weighted 0-100 diagnostic across every core HubSpot subsystem.",
+      "bullets": [
+        "Pillar 1: Data Model, Associations & Duplicate Hygiene (20%)",
+        "Pillar 2: Properties & Schema Sprawl (15%)",
+        "Pillar 3: Workflows, Lists & Automation Integrity (20%)",
+        "Pillar 4: Marketing Contacts & Seat Billing Efficiency (20%)",
+        "Pillar 5: Pipelines, Lifecycle Stages & Reporting Trust (15%)",
+        "Pillar 6: Integrations, Sync Conflicts & User Permissions (10%)"
+      ],
+      "artifacts_referenced": [
+        "artifacts/hubspot_audit_and_billing_workbook.xlsx"
+      ]
+    },
+    {
+      "title": "Chapter 3: Stopping Billing Bleed — Marketing Contacts & Seat Audits",
+      "goal": "Deliver immediate cash ROI by eliminating marketing-contact tier creep and unused paid seats.",
+      "bullets": [
+        "Exact HubSpot billing mechanics: 1-contact auto-upgrade rule, monthly update date (1st of month annual / renewal day monthly), peak-count billing, and annual-renewal downgrade rule",
+        "Account & Billing > Marketing Contacts > Clean up contacts + setting a Maximum Marketing Contacts cap",
+        "Auditing forms, integrations, and workflows that silently flip contacts to marketing",
+        "Seat hygiene: Core ($50-$75/mo) and Sales/Service ($100-$150/mo) seat inactivity audit"
+      ],
+      "artifacts_referenced": [
+        "artifacts/checklist_billing_audit.md",
+        "artifacts/hubspot_audit_and_billing_workbook.xlsx"
+      ]
+    },
+    {
+      "title": "Chapter 4: Dependency-Safe Cleanup Order (Why Order Prevents Outages)",
+      "goal": "Establish the strict dependency sequence so cleanups never break live routing, attribution, or integrations.",
+      "bullets": [
+        "The 6-stage immutable order: Backup -> Billing Stops -> Data Model & Lifecycle -> Workflow Quarantine -> Properties -> Duplicates & Reporting",
+        "Worked failure examples: deleting a '0-enrollment' workflow referenced by another workflow, or archiving a property mapped by an external integration",
+        "Running small-batch validation (50-100 test records) before bulk actions"
+      ],
+      "artifacts_referenced": [
+        "artifacts/sop_dependency_cleanup.md",
+        "artifacts/hubspot_audit_and_billing_workbook.xlsx"
+      ]
+    },
+    {
+      "title": "Chapter 5: Property Sprawl, Workflow Quarantine & Irreversible Merge Safety",
+      "goal": "Provide exact step-by-step SOPs for the three highest-risk cleanup operations in HubSpot.",
+      "bullets": [
+        "Property audit using Export all properties (fill rate, usages, last updated, update source): Keep / Consolidate / Archive decision rules",
+        "The 30-Day Workflow Quarantine method (turn off + Quarantine folder + monitor -> delete only after 30 days; 90-day restore window)",
+        "Duplicate merging via Data Management > Data Quality > Manage Duplicates: irreversible-merge warnings, association checks, and 14-day rejection undo"
+      ],
+      "artifacts_referenced": [
+        "artifacts/template_naming_governance.md",
+        "artifacts/checklist_workflow_quarantine.md",
+        "artifacts/sop_duplicate_merge_safety.md"
+      ]
+    },
+    {
+      "title": "Chapter 6: Zero-PII AI Analysis Using HubSpot Metadata Exports",
+      "goal": "Accelerate schema clustering, naming standardization, and executive reporting with LLMs without exposing customer PII.",
+      "bullets": [
+        "The Golden Privacy Rule: only export structural metadata (property definitions, workflow inventories, stage names) — NEVER contact rows, emails, or deal notes",
+        "Disabling consumer LLM training / using Temporary Chat before pasting internal company schema",
+        "Walking through the 8 self-contained prompts (including worked input/output examples)"
+      ],
+      "artifacts_referenced": [
+        "artifacts/ai_metadata_prompts.md"
+      ]
+    },
+    {
+      "title": "Chapter 7: Governance & Keeping the Portal Clean (Quarterly Operating Cadence)",
+      "goal": "Prevent portal entropy from returning 6 months after cleanup.",
+      "bullets": [
+        "Property & workflow naming conventions ([HUB]_[OBJECT]_[PURPOSE]_[VERSION])",
+        "Restricting Edit Property Settings and Set Marketing Contact permissions",
+        "The 45-minute monthly pre-update-date billing check and quarterly mini-audit"
+      ],
+      "artifacts_referenced": [
+        "artifacts/template_naming_governance.md",
+        "artifacts/checklist_billing_audit.md"
+      ]
+    },
+    {
+      "title": "Chapter 8: Presenting Findings & Running Paid Client Audits (Consultant Edition)",
+      "goal": "Translate technical findings into executive sign-off for in-house leaders—and package $1,500-$5,000 fixed-price client audits for consultants.",
+      "bullets": [
+        "Framing findings around revenue leakage, billing savings, and risk reduction (not technical jargon)",
+        "Structuring the 30-day remediation roadmap (Quick Wins / Structural Fixes / Governance)",
+        "How Consultant / Agency Edition buyers use the White-Label Executive Readout, Scoping Proposal, and Handoff SOW"
+      ],
+      "artifacts_referenced": [
+        "artifacts/consultant_executive_readout.md",
+        "artifacts/consultant_scoping_and_proposal.md",
+        "artifacts/consultant_cleanup_handoff_kit.md"
+      ]
+    }
+  ],
+  "estimated_pages": 32,
+  "estimated_templates": 5,
+  "estimated_checklists": 4,
+  "creation_timeline": "2 weeks"
+}

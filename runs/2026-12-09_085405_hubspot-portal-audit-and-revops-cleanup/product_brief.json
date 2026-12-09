@@ -1,0 +1,35 @@
+{
+  "opportunity_name": "The HubSpot Portal Audit & Safe Cleanup System",
+  "target_user": "Two primary B2B segments: (1) In-house RevOps managers, Marketing Ops leads, and HubSpot admins who inherited an undocumented, messy portal or face an upcoming HubSpot renewal; (2) Freelance HubSpot consultants and small RevOps agencies delivering $1,500-$5,000 client portal audits without paying $399/mo for white-label SaaS tools.",
+  "format": "playbook",
+  "core_promise": "Audit any HubSpot portal in 48 hours, cut hidden marketing-contact and seat billing waste before renewal, and clean up properties, duplicates, and workflows in dependency-safe order without breaking live revenue.",
+  "price": 79,
+  "price_justification": "Anchored against $3,000-$11,000 agency portal audits (Profoundly 2026), $490/portal one-time OAuth scanners, $79-$399/mo workflow audit apps (Howly), and $199.99 existing Gumroad audit kits. In-House Ops Edition ($79) is an instant company-card write-off paid back on a single marketing-contact or seat downgrade; Consultant / Agency White-Label Edition ($149) pays for itself 20x on a single $3,000 client audit.",
+  "ai_leverage": "Zero-PII Metadata AI Prompt Pack (8 self-contained prompts) operating exclusively on HubSpot metadata exports (property schema CSVs from Settings > Properties > Export all properties, workflow inventory lists, lifecycle rules) with explicit instructions to never paste customer contact emails, names, phone numbers, or deal notes.",
+  "differentiator": "Zero-OAuth, one-time B2B system combining: (1) a live formula-driven 8-tab Excel/Google Sheets 6-Pillar Health Scorecard & Marketing-Contact Billing Waste Calculator (.xlsx), (2) a dependency-safe 6-stage cleanup runbook verified against 2026 HubSpot Knowledge Base mechanics (Backup -> Billing Stops -> Data Model -> Workflow Quarantine -> Properties -> Dedupes & Reporting), (3) zero-PII metadata AI prompts, and (4) optional Consultant White-Label Executive Readout & Scoping Kit (.docx + HTML + Markdown).",
+  "deliverables": [
+    "Action-first Playbook (Chapters 0-8, print/PDF-ready HTML + Markdown source)",
+    "Formula-driven 8-tab Excel/Google Sheets Audit & Billing Waste Workbook (.xlsx) with separate Fictional Demo tab",
+    "Pre-Cleanup Backup & Rollback SOP",
+    "Dependency-Order Cleanup Runbook",
+    "Marketing Contacts & Seat Billing Audit Checklist",
+    "Property & Schema Naming Governance Standard",
+    "Workflow Quarantine & Dependency Checklist",
+    "Duplicate Merge Safety Protocol",
+    "Stakeholder Discovery Interview Script",
+    "Zero-PII Metadata AI Prompt Pack (8 self-contained prompts)",
+    "Consultant White-Label Edition ($149): Executive Readout Report Template, Client Audit Scoping & Fixed-Price Proposal Kit, and 30-Day Cleanup Handoff SOW Template"
+  ],
+  "distribution_channels": [
+    "Gumroad listing + direct landing page (instant ZIP download)",
+    "Organic SEO & YouTube tutorials ('how to audit an inherited HubSpot portal', 'cut HubSpot marketing contacts bill before renewal', 'safely delete unused HubSpot workflows')",
+    "LinkedIn RevOps teardowns and anonymised portal-audit architecture posts",
+    "Free ungated lead magnet ('The 15-Minute HubSpot Billing & Workflow Leak Check') driving email opt-in",
+    "RevOps newsletters and HubSpot practitioner communities (value-first sharing, compliant with community rules)"
+  ],
+  "success_metrics": {
+    "user_goal": "Complete a scored 6-pillar portal audit within 48 hours, surface concrete marketing-contact/seat savings before the next update date, and execute property/workflow cleanup with zero broken revenue automations.",
+    "financial_goal": "$5,000 in first 90 days (~50 mixed In-House $79 and Consultant $149 buyers); validate conversion before expanding into Salesforce/Migration editions.",
+    "impact_goal": "50+ RevOps teams and freelance consultants running repeatable, documented portal audits."
+  }
+}

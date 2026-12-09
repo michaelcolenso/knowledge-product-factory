@@ -1,0 +1,118 @@
+{
+  "items": [
+    {
+      "name": "8-Tab HubSpot Audit & Billing Waste Workbook",
+      "file_name": "artifacts/hubspot_audit_and_billing_workbook.xlsx",
+      "purpose": "Formula-driven 6-Pillar Scorecard (42 checks), Executive Dashboard, Billing Waste Calculator, Property Retirement Log, Workflow Quarantine Log, 30-Day Sprint Tracker, and separate Fictional Demo tab",
+      "format": "xlsx",
+      "category": "workbook"
+    },
+    {
+      "name": "Pre-Cleanup Backup & Rollback SOP",
+      "file_name": "artifacts/sop_backup_and_rollback.md",
+      "purpose": "Step-by-step pre-cleanup export checklist and incident rollback reference table",
+      "format": "markdown",
+      "category": "sop"
+    },
+    {
+      "name": "Stakeholder Discovery Interview Script",
+      "file_name": "artifacts/template_stakeholder_discovery.md",
+      "purpose": "30-minute discovery guide for Sales, Marketing, CS, and Finance/IT leads before opening Settings",
+      "format": "markdown",
+      "category": "template"
+    },
+    {
+      "name": "Marketing Contacts & Seat Billing Audit Checklist",
+      "file_name": "artifacts/checklist_billing_audit.md",
+      "purpose": "Pre-update-date non-marketing cleanup, max-contact cap setup, seat audit, and renewal downgrade email",
+      "format": "markdown",
+      "category": "checklist"
+    },
+    {
+      "name": "Dependency-Order Cleanup Runbook (6 Stages)",
+      "file_name": "artifacts/sop_dependency_cleanup.md",
+      "purpose": "Strict 6-stage remediation order preventing broken routing, sync loops, and outages",
+      "format": "markdown",
+      "category": "sop"
+    },
+    {
+      "name": "Workflow Quarantine & Dependency Checklist",
+      "file_name": "artifacts/checklist_workflow_quarantine.md",
+      "purpose": "5-point dependency check and 30-day Quarantine-before-deletion protocol",
+      "format": "markdown",
+      "category": "checklist"
+    },
+    {
+      "name": "Duplicate Merge Safety Protocol",
+      "file_name": "artifacts/sop_duplicate_merge_safety.md",
+      "purpose": "Irreversible-merge protection rules, primary-record selection hierarchy, and 50-pair pilot workflow",
+      "format": "markdown",
+      "category": "sop"
+    },
+    {
+      "name": "Property, Workflow & Permissions Governance Standard",
+      "file_name": "artifacts/template_naming_governance.md",
+      "purpose": "Permanent naming conventions, permissions matrix, 5-question property intake form, and quarterly cadence",
+      "format": "markdown",
+      "category": "template"
+    },
+    {
+      "name": "Zero-PII Metadata AI Prompt Pack (8 Self-Contained Prompts)",
+      "file_name": "artifacts/ai_metadata_prompts.md",
+      "purpose": "8 self-contained prompts operating strictly on structural HubSpot metadata exports (zero customer PII)",
+      "format": "markdown",
+      "category": "ai_prompts"
+    },
+    {
+      "name": "White-Label Executive Readout Report Template — Markdown (Consultant Edition)",
+      "file_name": "artifacts/consultant_executive_readout.md",
+      "purpose": "Client-ready audit readout report linking scorecard metrics, billing savings, and 30-day roadmap",
+      "format": "markdown",
+      "category": "consultant"
+    },
+    {
+      "name": "White-Label Executive Readout Report Template — Word/Google Docs (Consultant Edition)",
+      "file_name": "artifacts/consultant_executive_readout.docx",
+      "purpose": "Ready-to-brand .docx client audit readout report template for Microsoft Word or Google Docs",
+      "format": "docx",
+      "category": "consultant"
+    },
+    {
+      "name": "Client Audit Scoping, Pricing & Proposal Kit — Markdown (Consultant Edition)",
+      "file_name": "artifacts/consultant_scoping_and_proposal.md",
+      "purpose": "Fixed-price audit pricing benchmarks, 7-question discovery scoping checklist, and proposal template",
+      "format": "markdown",
+      "category": "consultant"
+    },
+    {
+      "name": "Client Audit Scoping, Pricing & Proposal Kit — Word/Google Docs (Consultant Edition)",
+      "file_name": "artifacts/consultant_scoping_and_proposal.docx",
+      "purpose": "Ready-to-brand .docx fixed-price audit scoping & proposal template for Microsoft Word or Google Docs",
+      "format": "docx",
+      "category": "consultant"
+    },
+    {
+      "name": "30-Day Cleanup Sprint SOW & Retainer Handoff Kit — Markdown (Consultant Edition)",
+      "file_name": "artifacts/consultant_cleanup_handoff_kit.md",
+      "purpose": "Dependency-ordered cleanup sprint SOW outline with scope boundaries and monthly RevOps retainer pitch",
+      "format": "markdown",
+      "category": "consultant"
+    },
+    {
+      "name": "30-Day Cleanup Sprint SOW & Retainer Handoff Kit — Word/Google Docs (Consultant Edition)",
+      "file_name": "artifacts/consultant_cleanup_handoff_kit.docx",
+      "purpose": "Ready-to-brand .docx 30-day cleanup sprint SOW & retainer handoff template for Microsoft Word or Google Docs",
+      "format": "docx",
+      "category": "consultant"
+    }
+  ],
+  "total_count": 15,
+  "categories": {
+    "workbooks": 1,
+    "sops": 3,
+    "checklists": 2,
+    "templates": 2,
+    "ai_prompts": 1,
+    "consultant": 6
+  }
+}
