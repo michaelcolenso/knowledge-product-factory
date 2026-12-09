@@ -407,9 +407,9 @@ def _gates_for_mode(mode: str, run_dir: Path) -> list[int]:
         gates.append(3)
     if 4 not in gates and (run_dir / "package_manifest.json").exists():
         gates.append(4)
-    if 5 not in gates and (
-        find_launch_dir(run_dir) is not None or (run_dir / "launch_assets.json").exists()
-    ):
+    launch_dir = find_launch_dir(run_dir)
+    has_launch_files = launch_dir is not None and any(launch_dir.iterdir())
+    if 5 not in gates and (has_launch_files or (run_dir / "launch_assets.json").exists()):
         gates.append(5)
     return sorted(set(gates))
 
